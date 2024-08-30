@@ -1,2 +1,2 @@
-## Actores relevantes y Diagrama de proceso:
+## Actores relevantes y Diagrama de contexto:
 ---

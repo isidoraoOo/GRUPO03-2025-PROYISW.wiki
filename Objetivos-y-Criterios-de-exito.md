@@ -15,7 +15,7 @@ de esta manera se sabe cómo se trabajaba y que es lo que se debe optimizar, com
 ### **Criterios de éxito:**
 <p>
 En cuanto a criterios de éxito, este debe cumplir el mínimo de lo que está pidiendo el cliente, que sea acorde a lo que necesita el usuario final y 
-cumplir con los lineamientos o requisitos mínimos del software para que lo pueda incorporar a la empresa, tales como:<br>
+cumplir con los lineamientos o requisitos mínimos del software para que lo pueda incorporar a la empresa, tales como:<br><br>
 + Cumplir con el tiempo establecido para la elaboración del proyecto.<br>
 + Administrar distintas fuentes de información, las cuales debe ordenar, clasificar y actualizar, y de estas extrae la información más relevante de las 
   cuales creará los futuros boletines.<br>

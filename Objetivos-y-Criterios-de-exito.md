@@ -16,6 +16,6 @@ En cuanto a criterios de éxito, este debe cumplir el mínimo de lo que está pi
 cumplir con los lineamientos o requisitos mínimos del software para que lo pueda incorporar a la empresa, tales como:<br><br>
 + Se logra disminuir significativamente el proceso de generación de boletines en más de un 50% aproximadamente (antes = 3 meses; Ahora = menos de un mes).<br>
 + Debe ser amigable con el usuario final, de manera que resulte sencillo de acceder o utilizar, y a su vez el usuario final esta satisfecho con el producto final.<br>
-+ Las historias de usuario creadas y propuestas en los objetivos son completamente satisfechas.<br>
++ Las historias de usuario creadas y propuestas en los objetivos son completamente satisfechas, es decir, cubre todas las necesidades y criterios de aceptación descubiertas durante el desarrollo del proyecto y cumplimiento de objetivos.<br>
 + Cumplir con el tiempo establecido para la elaboración del proyecto y además el software tiene un buen rendimiento.<br>
 </p>

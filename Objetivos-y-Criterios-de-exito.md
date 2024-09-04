@@ -3,7 +3,7 @@
 ### **Objetivos:**
 <p>
 El proyecto VIGIFIA necesita un software que automatice el proceso de creación de distintos boletines con información de tecnologías, 
-ciencia, mercado, entre otras áreas. Para ello se deben plantear los siguientes objetivos:<br>
+ciencia, mercado, entre otras áreas. Para ello se deben plantear los siguientes objetivos:<br><br>
 + Reconocer a los usuarios finales: Esto ayuda a levantar el software teniendo en mente quienes serán quienes ocupen el producto final
 y no desviarse durante el levantamiento de este.<br>
 + Manejar como se comporta la empresa: Se debe manejar el cómo se producen los boletines, fuentes, formato, entre otra información útil,

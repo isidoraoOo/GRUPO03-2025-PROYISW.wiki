@@ -9,6 +9,7 @@ y no desviarse durante el levantamiento de este.<br>
 + Manejar como se comporta la empresa: Se debe manejar el cómo se producen los boletines, fuentes, formato, entre otra información útil,
 de esta manera se sabe cómo se trabajaba y que es lo que se debe optimizar, como los diversos links de los que extrae información la empresa FIA.<br>
 + Crear una historia de usuario: Esta se debe crear con el fin de estar trabajando en un mismo contexto el equipo de desarrollo de software y el usuario, con el fin de evitar problemas de comunicación. Además, al contar con la HU, y conversaciones con los stakeholders, se pueden crear criterios de aceptación y tener los criterios de éxito aún más claros.
++ funcionalidad: optimizar la búsqueda y selección de fuentes, automatizando el filtrado de éstas en función de la temática y variables particulares relacionadas al boletín.
 </p>
 
 ### **Criterios de éxito:**

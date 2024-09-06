@@ -3,9 +3,11 @@
 
 ### **Actores:**
 <p>
-- Usuario: encargados de las fuentes de información/ bibliotecóloga<br>
-- Fuentes de información<br>
-- Dirección / Administración<br>
+
+- Usuario: encarga dos de las fuentes de información/ bibliotecóloga <br>
+- Fuentes de información <br>
+- Dirección / Administración <br>
+
 </p>
 
 ### **Diagrama de Contexto:**
@@ -15,6 +17,9 @@
 ### **Especificaciones:**
 
 + Dirección: La dirección que está a cargo de la toma de decisiones, dependiendo de sus necesidades, ingresará los parámetros que recibirá el software VIGIFIA, y con esto realizará sus respectivos filtros a las distintas fuentes de información para posteriormente generar el boletín.<br>
+
 + Bibliotecólogas: Son las encargadas de ingresar las distintas fuentes de información con las que trabajara el software.<br>
+
 + Fuentes de información: El software VIGIFIA, extraerá las ideas principales de cada fuente de información, dependiendo de los parámetros que haya ingresado la dirección, y filtrando las mejores ideas extraídas el software las almacenara para la posterior generación de boletín.<br>
+
 + Boletín: El boletín es generado por el software VIGIFIA, y este contiene diversos tipos de información de diferentes fuentes, y una vez creado estará visible para cualquier persona en la pagina web.

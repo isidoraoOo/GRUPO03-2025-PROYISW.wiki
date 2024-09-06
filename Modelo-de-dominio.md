@@ -5,4 +5,5 @@
 
 ### **Especificaciones:**<br>
 #### **Clases y sus atributos:**<br>
+Usuario:
 #### **Asociaciones:**<br>

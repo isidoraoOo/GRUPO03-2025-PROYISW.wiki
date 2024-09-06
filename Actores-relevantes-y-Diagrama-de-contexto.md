@@ -3,9 +3,9 @@
 
 ### **Actores:**
 <p>
-+ Usuario: encargados de las fuentes de información/ bibliotecóloga<br>
-+ Fuentes de información<br>
-+ Dirección / Administración<br>
+- Usuario: encargados de las fuentes de información/ bibliotecóloga<br>
+- Fuentes de información<br>
+- Dirección / Administración<br>
 </p>
 
 ### **Diagrama de Contexto:**

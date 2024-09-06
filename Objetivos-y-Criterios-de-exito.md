@@ -1,5 +1,5 @@
 **[Home](Home)**
-### Objetivos y criterios de éxito:
+## Objetivos y criterios de éxito:
 
 El proyecto VIGIFIA necesita un software que automatice el proceso de creación de boletines con información respectiva a tecnologías, patentes, proyectos, ciencia, mercado, entre otras áreas de relevancia e interés para los lineamientos ministeriales y de FIA.
 

@@ -5,19 +5,35 @@ El proyecto VIGIFIA necesita un software que automatice el proceso de creación 
 
 ### **Objetivos:**
 <p>
-#Objetivo principal del proyecto:
-Optimizar la búsqueda y selección de fuentes del proceso de creación de boletines, automatizando el filtrado de éstas en función de la temática y variables particulares relacionadas a la solicitud.<br><br>
-+ Manejar como se comporta la empresa y optimizar el proceso: Se debe manejar el cómo se producen los boletines, fuentes, formato, entre otra información útil, de esta manera se sabe cómo se trabajaba y a su vez, obtener información de proceso a optimizar, disminuyendo el tiempo de lo que tardaría el mismo proceso manualmente, en este caso, la disminución de tiempos en la generación de boletines por parte de FIA.<br>
-+ Reconocer a los usuarios finales: Esto ayuda a levantar el software teniendo en mente quienes serán quienes ocupen el producto final y no desviarse durante el levantamiento de este, obteniendo beneficios como lo es el satisfacer las expectativas y necesidades del cliente y/o usuario.<br>
-+ Crear una historia de usuario: Esta se debe crear con el fin de estar trabajando en un mismo contexto el equipo de desarrollo de software y el usuario, con el fin de evitar problemas de comunicación. Además, al contar con la HU, y conversaciones con los stakeholders, se pueden crear criterios de aceptación y tener los criterios de éxito aún más claros, (este punto está fuertemente relacionado con el punto anterior).
+El objetivo principal del proyecto es optimizar la búsqueda y selección de fuentes del proceso de creación de boletines, automatizando el filtrado de éstas en función de la temática y variables particulares relacionadas a la solicitud. En base a ello, se definen algunos objetivos puntuales como los listados a continuación: <br><br>
+
+- Entender cómo funciona y se comporta la empresa: <br>
+Comprender cómo se producen los boletines, fuentes, formatos, entre otra información pertinente al proceso que se busca apoyar. De esta manera se entiende el ambiente en que se enmarca el proyecto, con lo que es posible analizar el proceso actual para obtener información al respecto y buscar oportunidades de mejora y optimización. <br> <br>
+
+- Optimizar el proceso: <br>
+Reducir el tiempo de ejecución del proceso actual mediante la implementación del producto de soporte. En particular, disminuir significativamente el tiempo requerido para completar la generación de boletines por parte de FIA. <br> <br>
+
+- Satisfacción del usuario: <br>
+El producto final debe ser amigable con el usuario, resultándole de sencillo acceso y uso. Por sobre todo, debe ser de utilidad y eficaz, convirtiendo el producto en un aporte positivo al trabajo del usuario. <br> <br>
+
+- Administrar distintas fuentes de información: <br>
+El producto debe ordenar, clasificar y actualizar su repositorio de fuentes de información. Debe ser capaz de administrar la información en función de ciertos parámetros y lineamientos que se ingresarán manualmente, además de gestionar y clasificar jerárquicamente en 4 niveles: Sector, eje temático, tópicos y etiqueta. <br> <br>
+
+- Selección de fuentes de información: <br>
+En función de los criterios ingresados, debe ser capaz de seleccionar las fuentes de información que resulten más adecuadas para el requerimiento. Así, automatizando la labor que previamente se realizaba manualmente. <br> <br>
 </p>
 
 ### **Criterios de éxito:**
 <p>
-En cuanto a criterios de éxito, este debe cumplir el mínimo de lo que está pidiendo el cliente, que sea acorde a lo que necesita el usuario final y 
-cumplir con los lineamientos o requisitos mínimos del software para que lo pueda incorporar a la empresa, tales como:<br><br>
-+ Se logra disminuir significativamente el proceso de generación de boletines en más de un 50% aproximadamente (antes = 3 meses; Ahora = menos de un mes).<br>
-+ Debe ser amigable con el usuario final, de manera que resulte sencillo de acceder o utilizar, y a su vez el usuario final esta satisfecho con el producto final.<br>
-+ Las historias de usuario creadas y propuestas en los objetivos son completamente satisfechas, es decir, cubre todas las necesidades y criterios de aceptación descubiertas durante el desarrollo del proyecto y cumplimiento de objetivos.<br>
-+ Cumplir con el tiempo establecido para la elaboración del proyecto y además el software tiene un buen rendimiento.<br>
+En cuanto a criterios de éxito, se debe cumplir el mínimo de lo que está pidiendo el cliente, es decir, debe ser un producto acorde a lo que necesita el usuario final y cumplir con los lineamientos y requisitos para que se pueda incorporar a la empresa. Algunas métricas a partir de las cuales es posible medir y juzgar el cumplimiento de los objetivos propuestos, corresponden a las siguientes:<br><br>
+
+- La implementación del sistema de soporte ha demostrado ser efectiva mediante la comparación de tiempos de ejecución antes y después de su implementación. Específicamente,se logra disminuir significativamente el tiempo que requiere el proceso de generación de boletines en más de un 50% aproximadamente; reduciendo lo que anteriormente tomaba alrededor de tres meses, a menos de un mes. <br> <br>
+
+- El producto debe ser utilizado de manera regular por los usuarios. Una alta frecuencia de uso indicaría que el producto está cumpliendo con las expectativas y necesidades del usuario. <br> <br>
+
+- Los usuarios deben reportar una mejora en su eficiencia y calidad del trabajo debido al uso del nuevo sistema. La percepción de que el producto facilita la tarea y reduce la carga de trabajo manual, mejorando la eficiencia y calidad del proceso de generación de boletines. <br> <br>
+
+- El producto es capaz de acceder eficientemente a su biblioteca de fuentes, con lo que el desarrollo de su búsqueda de fuentes se realiza en un lapso de tiempo razonable. <br> <br>
+
+- Las fuentes seleccionadas por el producto corresponden a aquellas que más cumplen con los criterios establecidos y son pertinentes para la temática solicitada. La automatización del proceso de selección ha demostrado ser precisa y eficiente, reduciendo la intervención manual y mejorando la alineación con los requerimientos temáticos. <br> <br>
 </p>

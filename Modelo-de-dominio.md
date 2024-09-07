@@ -4,14 +4,16 @@
 ![Modelo de Dominio](https://i.imgur.com/2JnIIIy.png)
 
 ### **Especificaciones:**<br>
+
 #### **Clases y sus atributos:**<br>
 + Usuario ()
 + Solicitud (Fecha_Solicitud, Localidad, Temática)
 + Criterios (Parametros)
 + Fuentes de información (Tema, Fecha_info, Origen)
 + Boletín (Nombre, Tema_Boletín, Fecha_Publicación)
+
 #### **Asociaciones:**<br>
-+ Un usuario puede realizar 0 a muchas solicitudes; una solicitud debe ser realizada por un usuario
++ Un usuario puede realizar una o ninguna solicitud; una solicitud debe ser realizada por un usuario
 + Una solicitud puede contemplar 1 a muchos criterios; un criterio debe estar en una solicitud
 + Una solicitud realiza un boletin; un boletín responde a una solicitud
 + Un criterio puede verse en al menos una fuente de información; una fuente de información puede clasificar en 0 o muchos criterios

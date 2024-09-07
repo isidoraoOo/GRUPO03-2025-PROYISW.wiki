@@ -4,7 +4,7 @@
 ### **Actores:**
 <p>
 
-- Usuario: encarga dos de las fuentes de información/ bibliotecóloga <br>
+- Usuario: encargados de las fuentes de información/ bibliotecóloga <br>
 - Fuentes de información <br>
 - Dirección / Administración <br>
 

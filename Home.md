@@ -1,16 +1,13 @@
 # **Proyecto VIGIFIA**
 
 <p>
-El proyecto VIGIFIA tiene como objetivo brindar información seleccionada y analizada sobre temas<br>
-específicos en materia de tecnología, patentes, proyectos, ciencia, mercado, tendencias u otras áreas<br>
-de relevancia e interés para los lineamientos ministeriales y de FIA.
+El proyecto VIGIFIA tiene como objetivo brindar información seleccionada y analizada sobre temas específicos en materia de tecnología, patentes, proyectos, ciencia, mercado, tendencias u otras áreas de relevancia e interés para los lineamientos ministeriales y de FIA.
 </p>
 
 <p>
-Actualmente la empresa FIA realiza este labor generando boletines de vigilancia e inteligencia en innovación<br>
-pero tarda en promedio 3 meses en generar un boletín completo por lo que el proyecto busca optimizar y reducir estos<br>
-tiempos a través de un software, y para dicha creación el proyecto se fragmentara en 5 hitos, una pagina para cada uno<br>
-de estos hitos que se irán creando según los tiempos de entrega.
+Actualmente la empresa FIA realiza esta labor generando los boletines de vigilancia e inteligencia en innovación de manera completamente manual, en consecuencia, la creación de cada boletín toma en promedio 3 meses. A causa de ello, el presente proyecto busca optimizar y reducir estos tiempos a través de un software.
+
+El proyecto se realizará siguiendo el foco metodológico de trabajo iterativo e incremental, por lo que se fragmentará en 5 hitos; se irá creando una pàgina para cada uno de estos hitos según los tiempos de entrega.
 </p>
 
 ## Hito 1

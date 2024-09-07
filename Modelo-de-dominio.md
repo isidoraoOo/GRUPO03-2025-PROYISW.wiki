@@ -16,5 +16,5 @@
 + Un usuario puede realizar una o ninguna solicitud; una solicitud debe ser realizada por un usuario
 + Una solicitud puede contemplar 1 a muchos criterios; un criterio debe estar en una solicitud
 + Una solicitud realiza un boletin; un boletín responde a una solicitud
-+ Un criterio puede verse en al menos una fuente de información; una fuente de información puede clasificar en 0 o muchos criterios
-+ Una fuente de información puede utilizarse en muchos boletines; un boletin puede respaldarse en muchas fuentes de información
++ Un criterio puede seleccionar una a muchas fuentes de información en su filtrado; una fuente de información puede clasificar en 0 o muchos criterios
++ Una fuente de información puede utilizarse en ningún o muchos boletines; un boletin puede respaldarse en muchas fuentes de información

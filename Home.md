@@ -14,3 +14,6 @@ El proyecto se realizará siguiendo el foco metodológico de trabajo iterativo e
 + **[Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-exito)**
 + **[Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)**
 + **[Modelo de dominio](Modelo-de-dominio)**
+
+## Hito 2
++ **[Diagramas de secuencia](Diagramas-de-secuencia)**

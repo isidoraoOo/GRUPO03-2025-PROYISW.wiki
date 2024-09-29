@@ -1,4 +1,6 @@
 **[Home](Home)**
-1.
-2.
-3.
+
+1. Diagrama de Secuencia 1:<br>
+[![Diagramas-de-secuencia-drawio.png](https://i.postimg.cc/fbvLRwDy/Diagramas-de-secuencia-drawio.png)](https://postimg.cc/zLV5dYLY)
+
+El diagrama de secuencia corresponde a la primera historia de usuario que se encuentra en la sección issues, la cual corresponde al registro de nuevas fuentes de información, pero antes de realizar una inserción exitosa del software a su base de datos, esta realiza una verificación de si existe o no actualmente en su base de datos, antes de insertar dicha fuente de información.

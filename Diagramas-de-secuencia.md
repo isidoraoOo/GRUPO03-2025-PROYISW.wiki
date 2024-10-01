@@ -12,6 +12,6 @@ El diagrama de secuencia corresponde a la primera historia de usuario que se enc
 [Historia de usuario 2](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/3#issuecomment-2381022230)
 
 3. Diagrama de Secuencia:<br>
-[![Diagrama-de-secuencia-3-drawio.png](https://i.postimg.cc/8cdtFd6c/Diagrama-de-secuencia-3-drawio.png)](https://postimg.cc/2L64MZTN)
+![](https://github.com/Ponquesitoo/A-D/blob/a411a9c639e9f0e6ec083dcc75fc0ac409b1be67/Images/HU3_diagrama.PNG)
 
 [Historia de usuario 3](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/4#issuecomment-2381056208)

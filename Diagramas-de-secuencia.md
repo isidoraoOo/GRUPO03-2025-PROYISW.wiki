@@ -3,7 +3,7 @@
 ### Diagrama de Secuencia 1
 
 + [Historia de usuario 1](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/2#issuecomment-2380879461)<br>
-El diagrama de secuencia corresponde a la primera historia de usuario que se encuentra en la sección Issues; esta corresponde al registro de nuevas fuentes de información y su manejo. Antes de realizar una inserción exitosa del software a su base de datos, esta verifica si ya se encuentra registrada, en caso que no lo esté, el software cataloga la fuente y procede a almacenarla junto a sus categorías.
+El diagrama de secuencia corresponde a la primera historia de usuario que se encuentra en la sección Issues; esta corresponde al registro de nuevas fuentes de información y su manejo. Antes de realizar una inserción exitosa del software a su base de datos, esta verifica si ya se encuentra registrada, en caso que no lo esté, el software cataloga la fuente y procede a almacenarla junto a sus categorías. <br>
 
 
 [![Diagramas-de-secuencia-drawio-3.png](https://i.postimg.cc/ryHH7g8G/Diagramas-de-secuencia-drawio-3.png)](https://postimg.cc/s1pKhYG1)
@@ -13,7 +13,7 @@ El diagrama de secuencia corresponde a la primera historia de usuario que se enc
 
 ### Diagrama de Secuencia 2
 + [Historia de usuario 2](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/3#issuecomment-2381022230)<br>
-En el diagrama a continuación, una vez que se ha realizado la selección de las fuentes (según el diagrama de HU1), estas pasan al módulo de selección del software. Desde allí, las fuentes seleccionadas son enviadas al sintetizador, que es la parte del software encargada de generar resúmenes para cada una de ellas. Finalmente, los resúmenes son devueltos a las bibliotecólogas (usuarios).
+En el diagrama a continuación se ilustra la segunda historia de usuario. Una vez que se ha realizado la selección de las fuentes (según el diagrama de HU3), estas se rescatan de la base de datos. A continuación, las fuentes son enviadas al sintetizador, que es la parte del software encargada de generar un resumen para cada una de ellas. Finalmente, los resúmenes son devueltos a las bibliotecólogas (usuarios).
 
 [![IMG-20241001-WA0002.jpg](https://i.postimg.cc/W3PT7FLg/IMG-20241001-WA0002.jpg)](https://postimg.cc/4KwDf33x)
 

@@ -6,7 +6,7 @@ El diagrama de secuencia corresponde a la primera historia de usuario que se enc
 [![Diagramas-de-secuencia-drawio-3.png](https://i.postimg.cc/ryHH7g8G/Diagramas-de-secuencia-drawio-3.png)](https://postimg.cc/s1pKhYG1)
 
 + [Historia de usuario 2](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/3#issuecomment-2381022230)<br>
-BLABLABLA
+En el diagrama a continuación, una vez que se ha realizado la selección de las fuentes (según el diagrama de HU1), estas pasan al módulo de selección del software. Desde allí, las fuentes seleccionadas son enviadas al sintetizador, que es la parte del software encargada de generar resúmenes para cada una de ellas. Finalmente, los resúmenes son devueltos a las bibliotecólogas (usuarios).
 
 [![IMG-20240930-WA0074.jpg](https://i.postimg.cc/FHg10zv8/IMG-20240930-WA0074.jpg)](https://postimg.cc/w1M6p67Q)
 

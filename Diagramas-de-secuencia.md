@@ -8,7 +8,7 @@ El diagrama de secuencia corresponde a la primera historia de usuario que se enc
 + [Historia de usuario 2](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/3#issuecomment-2381022230)<br>
 BLABLABLA
 
-[![diagrama-de-secuencia-hu2-Sequence-diagram.png](https://i.postimg.cc/grFbpKP0/diagrama-de-secuencia-hu2-Sequence-diagram.png)](https://postimg.cc/YL3sfY0c)
+[![IMG-20240930-WA0074.jpg](https://i.postimg.cc/FHg10zv8/IMG-20240930-WA0074.jpg)](https://postimg.cc/w1M6p67Q)
 
 + [Historia de usuario 3](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/4#issuecomment-2381056208)<br>
 El diagrama de secuencia consta de ingresar los parámetros, por parte de la direccion de FIA, para realizar una seleccion de aquellas fuentes que sean mas relevantes y pertinentes de acuerdo a dichos parametros, luego, si el usuario esta de acuerdo con los rangos de similitud entregados por el software, este debe realizar una confirmación para que el sistema a realizar una búsqueda en la base de datos de fuentes, filtrando aquellas que coinciden con las categorías especificadas. Finalmente, VIGIFIA devuelve y muestra una lista de las fuentes de información que cumplen con los parámetros establecidos.

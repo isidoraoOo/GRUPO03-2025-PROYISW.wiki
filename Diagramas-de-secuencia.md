@@ -14,4 +14,5 @@ El diagrama de secuencia corresponde a la primera historia de usuario que se enc
 3. Diagrama de Secuencia:<br>
 ![](https://github.com/Ponquesitoo/A-D/blob/a411a9c639e9f0e6ec083dcc75fc0ac409b1be67/Images/HU3_diagrama.PNG)
 
-[Historia de usuario 3](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/4#issuecomment-2381056208)
+[Historia de usuario 3](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/4#issuecomment-2381056208)<br>
+El diagrama de secuencia corresponde a la tercera historia de usuario realizada por los miembros de la dirección de FIA, este diagrama consta de ingresar los parámetros para realizar una seleccion de aquellas fuentes que sean mas relevantes o pertinentes de acuerdo a dichos parametros, luego, si el usuario esta de acuerdo con los rangos de similitud entregados por el software, este debe realizar una confirmación para que el sofrware realice una busqueda y retorne una lista de todas aquellas fuentes que cumplan con la lista de categorias entregada.

@@ -24,3 +24,13 @@ En el diagrama a continuación se ilustra la segunda historia de usuario. Una ve
 El diagrama, en relación a la tercera historia de usuario, ilustra el evento de selección de fuentes. Por parte de la direccion de FIA se realiza una solicitud de selección, a lo cual el software debe retornar una seleccion de aquellas fuentes que sean mas relevantes y pertinentes de acuerdo a dichos parametros. Para ello, el programa considera rangos de similitud, es decir, si ingresara como parámetro "rosado", el rango podría incluir desde "rosa pastel" a "fucsia". Luego, si el usuario esta de acuerdo con los rangos de similitud entregados por el software, realiza una confirmación para que el sistema comience con la búsqueda en la base de datos, filtrando aquellas que coinciden con las categorías especificadas. Finalmente, VIGIFIA devuelve y almacena una lista de las fuentes de información que cumplen con los parámetros establecidos.
 
 [![HU3-diagrama.png](https://i.postimg.cc/d02mfrCB/HU3-diagrama.png)](https://postimg.cc/Z9qdB9VB)
+
+***
+
+### Diagrama de Secuencia 4
++ [Historia de usuario 4](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/5#issue-2598439549)<br>
+En el diagrama se grafica la cuarta historia de usuario, enfocada en la gestión de cuentas, roles y permisos. 
+Cuando un nuevo usuario requiere acceso, el administrador —en este caso, el director— ingresa al panel de administración de Django para crear la cuenta correspondiente. Durante este proceso, define los permisos específicos que asignará al usuario, a quien finalmente proporciona las credenciales de acceso al sistema.
+Luego, los usuarios ingresan al sistema autenticándose en el login de la página exitosamente, con lo que se les conceden las facultades pertinentes a su rol, permitiéndoles únicamente el acceso a las funcionalidades autorizadas.
+
+[![HU4-drawio.png](https://i.postimg.cc/90WbsChx/HU4-drawio.png)](https://postimg.cc/Z9qdB9VB))

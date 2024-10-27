@@ -1,0 +1,225 @@
+# Instructivo
+A continuación se explica paso a paso cómo descargar, configurar y ejecutar la aplicación web a partir del repositorio de GitHub.
+
+***
+
+## Requisitos previos:
+En primer lugar, el dispositivo en que se desea ejecutar la aplicación debe contar con las siguientes dependencias instaladas y habilitadas:
+
+- git
+- pip
+- python
+
+- psycopg
+- libpq
+- _[Recomendado]_ Entorno virtual de python (virtualenv, venv, … ) 
+
+- Base de Datos: PostgreSQL 
+- Interfaz de la BD: pgAdmin
+
+El instructivo incluye instrucciones para instalar y configurar Django desde su instalación hasta el acceso a la aplicación web. En caso de utilizar un entorno virtual de python, se indica la instalación de psycopg.
+
+A modo de guía, se anexan las versiones utilizadas por el equipo para el desarrollo. Recomendamos su uso, en cuanto se ha probado su funcionamiento.
+
+Adicionalmente, es necesario contar con permisos de superusuario o administrador dentro del equipo donde se trabajará, puesto que hará falta para la instalación de software y modificación de configuraciones del proyecto.
+
+<br>
+
+**Consideraciones:**
+- En caso de estar trabajando en una distribución de Linux que haga distinción entre python y python3, reemplazar el comando <python> por <python3>.
+
+
+***
+
+
+## Configuración Inicial del Proyecto:
+
+**1. Clonar el repositorio de GitHub**
+   En la terminal, navegar hasta el directorio donde se desea copiar el repositorio e ingresar el comando:  <br>
+   `$ git clone https://github.com/isidoraoOo/GRUPO03-2024-PROYINF.git`
+
+   Esto generará una copia del proyecto en el equipo local. Nos desplazamos a dicha carpeta ingresando:  <br>
+   `$ cd GRUPO03-2024-PROYINF`
+
+  <br>
+
+**2. Crear y activar el entorno virtual de python   <br>**
+   El siguiente paso es opcional. Este nos permite trabajar dentro de un entorno virtual en lugar del entorno global, así aislamos las dependencias para evitar conflictos entre proyectos y proteger el sistema operativo. Teniendo ello en cuenta, recomendamos llevarlo a cabo, sin embargo, ha sido probado en entorno global tanto como en virtual por miembros del equipo.   <br>
+
+   En el directorio del proyecto se debe crear un nuevo entorno virtual Python llamado venv, el comando para crearlo es:   <br>
+   `$ python -m <herramienta> venv`
+   Simplemente se debe reemplazar <herramienta> con venv o la alternativa elegida. Para este ejemplo usamos venv.
+	
+   Lo activamos con la siguiente línea:   <br>
+   `$ source venv/bin/activate`
+
+   Notamos que el proceso se ha llevado a cabo correctamente cuando el prompt se ve antecedido por (venv), lo que indica que se ha activado el entorno virtual.
+
+  <br>
+
+**3. Instalación de Django   <br>**
+   Descargamos el framework con el gestor de paquetes pip:   <br>
+   `$ pip install django==<version>`   <br>
+   En <version> se debe reemplazar la versión que se desea instalar; igualmente, es posible omitir desde los signos de igualdad en adelante si no desea especificarla. Por nuestra parte, utilizamos la versión 5.1.2.
+	
+   Verificamos la correcta instalación mediante el comando:   <br>
+   `$ django-admin --version`
+
+  <br>
+
+***
+
+  <br>
+
+## Configuración Inicial de la Base de Datos:
+
+**1. Instalación de Psycopg   <br>**
+   En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
+   `$ pip install psycopg`
+
+   Con ello, podemos abandonar el entorno virtual y volver al entorno global.   <br>
+   `deactivate`
+
+  <br>
+
+**2. Creación de usuario en PostgreSQL   <br>**
+   Accedemos a la shell de Postgre e ingresamos la siguiente consulta para crear un usuario, el cual definiremos como dueño de la base de datos del proyecto:   <br>
+   `# CREATE USER <usuario> WITH PASSWORD '<contraseña>';`   <br>
+
+   Podemos visualizar la lista de roles y usuarios de Postgre ingresando la línea:   <br>
+   `# \du`   <br>
+   En ella deberíamos poder encontrar el usuario recién añadido.
+	
+  <br>
+
+**3. Creación de base de datos Sources en PostgreSQL   <br>**
+   De la misma manera, ingresamos la siguiente consulta. En usuario hemos de reemplazar por el nombre del usuario recién creado:   <br>
+   `# CREATE DATABASE Sources OWNER <usuario>;`   <br>
+
+   Para visualizar la lista de bases de datos, ingresamos la siguiente línea de comando:   <br>
+   `# \l`   <br>
+
+   Con ello podemos dejar el servidor de PostgreSQL.   <br>
+   `quit`   <br>
+
+  <br>
+
+***
+
+  <br>
+
+
+## Preparación de la Base de Datos 
+
+**1. Configurar el archivo settings.py   <br>**
+   En el gestor de archivos navegamos hasta la carpeta ‘VIGIFIA’, ubicada en el directorio del proyecto.   <br>
+   > GRUPO03-2024-PROYINF > VIGIFIA   <br>
+
+   Abrimos el archivo settings.py con el editor de texto de preferencia y bajamos hasta la línea número 78, donde se encuentra la configuración de la base de datos.   <br>
+
+   Allí es necesario ajustar los parámetros relativos al usuario, tal que:   <br>
+   > USER: Reemplazar por el <usuario> que creamos anteriormente, el cual tiene permisos sobre la base de datos ‘Sources’.   <br>
+   > PASSWORD: Reemplazar por la <contraseña> asociada al usuario de la base de datos.   <br>
+
+   En caso de tener la base de datos en un servidor distinto, modificar los parámetros del host.   <br>
+   > HOST: dirección IP o el nombre de dominio del servidor.   <br>
+  
+   127.0.0.1 corresponde a la dirección IP asociada con localhost por defecto, por lo que no hace falta realizar cambios si la base de datos se encuentra en la misma máquina.   <br>
+
+   Luego de haber realizado todas las modificaciones necesarias, guardamos el archivo settings.py.   <br>
+
+  <br>
+
+**2. Migrar base de datos   <br>**
+   Dirigirse a la carpeta del proyecto en la terminal; en caso de estar trabajando con entorno virtual, activarlo nuevamente.   <br>
+
+   Aseguramos que la configuración de la base de datos es correcta con el siguiente comando:   <br>
+   `$ python manage.py check --database default`   <br>
+   La salida debería indicar que no se identificaron problemas. Si no se ejecutó ningún error, procederemos a migrar la base de datos. <br>
+
+   Ejecutamos los siguientes comandos para aplicar las migraciones   <br>
+   `$ python manage.py makemigrations`   <br>
+   `$ python manage.py migrate`  <br>
+
+   Al ejecutar las migraciones, los modelos definidos en el código del proyecto se trasladan a la base de datos local, creando las tablas y relaciones necesarias. Esto permite que la aplicación pueda almacenar, recuperar y manipular datos de manera efectiva.   <br>
+
+  <br>
+
+***
+
+  <br>
+
+## Acceso y Administración de la Aplicación Web
+
+**1. Creación de un superusuario   <br>**
+   Django ofrece un panel de administración donde es posible gestionar modelos, usuarios y permisos de manera intuitiva.
+   Esta herramienta es fundamental para administradores de proyectos, ya que facilita la manipulación de datos sin necesidad de interactuar directamente con la base de datos; además de que permite asignar roles y permisos a otros usuarios.   <br>
+
+   Para tener acceso al admin de Django, ingresamos el siguiente comando para crear el usuario administrador:   <br>
+   `$ python manage.py createsuperuser`   <br>
+   Introduzca su dirección de correo electrónico, y cree una contraseña para el usuario cuando lo soliciten.   <br>
+
+  <br>
+
+**2. Correr Django   <br>**
+   Ejecutamos el siguiente comando para iniciar el servidor de desarrollo de Django y permitir conexiones desde cualquier dirección IP en el puerto 8080:   <br>
+   `$ python manage.py runserver 0.0.0.0:8080`   <br>
+   Esto abrirá el servidor en el puerto 8080; sin embargo, puede cambiarlo al puerto 8000, que es el predeterminado de Django, o cualquier otro puerto que prefiera.  <br>
+
+  <br>
+
+**3. Acceso a la aplicación web   <br>**
+   En el navegador web de preferencia visitamos la dirección:   <br>
+   > http://host:puerto   <br>
+
+   Por ejemplo, si el servidor se encuentra en la máquina local y se especificó el puerto 8080, la dirección corresponde a la siguiente:   <br>
+   > http://localhost:8080   <br>
+
+   Esto nos llevará a la página principal de Django.   <br>
+	
+   Para acceder al panel de administración de Django, navegamos a /admin en la misma URL, por ejemplo:   <br>
+   > http://localhost:8080/admin   <br>
+
+   Introduzca sus credenciales de superusuario y haga clic en "Iniciar sesión".   <br>
+
+  <br>
+
+***
+
+  <br>
+
+## Aplicación Web:
+
+  <br>
+
+***
+
+  <br>
+
+
+## Misceláneos:
+El programa fue probado en dispositivos Windows 10 y Debian 12.
+
+**Versiones de los programas utilizados**
+
+- Django: 5.1.2
+- Postgresql: 16.4
+- Python: 3.13.0, 3.11.2, 3.9.13
+
+- Psycopg:
+    - Psycopg: 3.2.3
+    - Psycopg2: 2.9.10
+    - Psycopg-binary: 2.9.10
+
+- Libpq:
+    - libpq5
+    - libpq-dev
+
+- Pip: 24.2
+
+**Tutoriales utilizados**
+
+Los siguientes tutoriales pueden ser de utilidad para la instalación de Django:
+- HowToForge. “Guía para instalar Django Web Framework en Debian 12”. (https://howtoforge.es/guia-para-instalar-django-web-framework-en-debian-12/)
+
+- PildorasInformáticas. “Curso Django”. (https://www.youtube.com/playlist?list=PLU8oAlHdN5BmfvwxFO7HdPciOCmmYneAB)

@@ -26,7 +26,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 <br>
 
 **Consideraciones:**
-- En caso de estar trabajando en una distribución de Linux que haga distinción entre python y python3, reemplazar el comando <python> por <python3>.
+- En caso de estar trabajando en una distribución de Linux que haga distinción entre python y python3, reemplazar el comando _python_ por _python3_.
 
 
 ***
@@ -47,8 +47,8 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
    El siguiente paso es opcional. Este nos permite trabajar dentro de un entorno virtual en lugar del entorno global, así aislamos las dependencias para evitar conflictos entre proyectos y proteger el sistema operativo. Teniendo ello en cuenta, recomendamos llevarlo a cabo, sin embargo, ha sido probado en entorno global tanto como en virtual por miembros del equipo.   <br>
 
    En el directorio del proyecto se debe crear un nuevo entorno virtual Python llamado venv, el comando para crearlo es:   <br>
-   `$ python -m <herramienta> venv`
-   Simplemente se debe reemplazar <herramienta> con venv o la alternativa elegida. Para este ejemplo usamos venv.
+   `$ python -m _herramienta_ venv`  <br>
+   Simplemente se debe reemplazar _herramienta_ con venv o la alternativa elegida. Para este ejemplo usamos venv.
 	
    Lo activamos con la siguiente línea:   <br>
    `$ source venv/bin/activate`
@@ -118,8 +118,8 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
    Abrimos el archivo settings.py con el editor de texto de preferencia y bajamos hasta la línea número 78, donde se encuentra la configuración de la base de datos.   <br>
 
    Allí es necesario ajustar los parámetros relativos al usuario, tal que:   <br>
-   > USER: Reemplazar por el <usuario> que creamos anteriormente, el cual tiene permisos sobre la base de datos ‘Sources’.   <br>
-   > PASSWORD: Reemplazar por la <contraseña> asociada al usuario de la base de datos.   <br>
+   > USER: Reemplazar por el _usuario_ que creamos anteriormente, el cual tiene permisos sobre la base de datos ‘Sources’.   <br>
+   > PASSWORD: Reemplazar por la _contraseña_ asociada al usuario de la base de datos.   <br>
 
    En caso de tener la base de datos en un servidor distinto, modificar los parámetros del host.   <br>
    > HOST: dirección IP o el nombre de dominio del servidor.   <br>
@@ -170,7 +170,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 
 **3. Acceso a la aplicación web   <br>**
    En el navegador web de preferencia visitamos la dirección:   <br>
-   > http://host:puerto   <br>
+   > http://_host:puerto_   <br>
 
    Por ejemplo, si el servidor se encuentra en la máquina local y se especificó el puerto 8080, la dirección corresponde a la siguiente:   <br>
    > http://localhost:8080   <br>

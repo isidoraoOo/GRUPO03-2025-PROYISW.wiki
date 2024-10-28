@@ -33,4 +33,4 @@ En el diagrama se grafica la cuarta historia de usuario, enfocada en la gestión
 Cuando un nuevo usuario requiere acceso, el administrador —en este caso, el director— ingresa al panel de administración de Django para crear la cuenta correspondiente. Durante este proceso, define los permisos específicos que asignará al usuario, a quien finalmente proporciona las credenciales de acceso al sistema.
 Luego, los usuarios ingresan al sistema autenticándose en el login de la página exitosamente, con lo que se les conceden las facultades pertinentes a su rol, permitiéndoles únicamente el acceso a las funcionalidades autorizadas.
 
-[![HU4-drawio.png](https://i.postimg.cc/90WbsChx/HU4-drawio.png)](https://postimg.cc/Z9qdB9VB))
+[![HU4-drawio.png](https://i.postimg.cc/90WbsChx/HU4-drawio.png)](https://postimg.cc/Z9qdB9VB)

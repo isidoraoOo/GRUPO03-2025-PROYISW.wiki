@@ -75,10 +75,7 @@ _**Instalación Manual**_ <br>
 
 * Instalación de Psycopg   <br>
    En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
-   `$ pip install psycopg`
-
-   Con ello, podemos abandonar el entorno virtual y volver al entorno global.   <br>
-   `deactivate`
+   `$ pip install psycopg` <br>
 
   <br>
 
@@ -86,6 +83,11 @@ _**Requirements.txt**_ <br>
    Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>
    `pip install -r requirements.txt` <br>
    Esto instalará todos los programas necesarios para el funcionamiento del proyecto base. Como se mencionó previamente, se recomienda ejecutarlo de manera aislada en cuanto evitamos conflictos entre proyectos,
+
+  <br>
+
+   Con ello, podemos abandonar el entorno virtual y volver al entorno global.   <br>
+   `deactivate`
 
   <br>
 

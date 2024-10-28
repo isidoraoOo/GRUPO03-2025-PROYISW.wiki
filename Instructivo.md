@@ -10,14 +10,11 @@ En primer lugar, el dispositivo en que se desea ejecutar la aplicación debe con
 - pip
 - python
 
-- psycopg
 - libpq
 - _[Recomendado]_ Entorno virtual de python (virtualenv, venv, … ) 
 
 - Base de Datos: PostgreSQL 
 - Interfaz de la BD: pgAdmin
-
-El instructivo incluye instrucciones para instalar y configurar Django desde su instalación hasta el acceso a la aplicación web. En caso de utilizar un entorno virtual de python, se indica la instalación de psycopg.
 
 A modo de guía, se anexan las versiones utilizadas por el equipo para el desarrollo. Recomendamos su uso, en cuanto se ha probado su funcionamiento.
 
@@ -51,20 +48,44 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
    `$ python -m _herramienta_ venv`  <br>
    Simplemente se debe reemplazar _herramienta_ con venv o la alternativa elegida. Para este ejemplo usamos venv.
 	
-   Lo activamos con la siguiente línea:   <br>
-   `$ source venv/bin/activate`
+   Lo activamos con la siguiente línea, dependiendo si nos encontramos en Linux o Windows, respectivamente: <br>
+   `$ source venv/bin/activate` <br>
+   `$ venv/Scripts/activate` <br>
 
    Notamos que el proceso se ha llevado a cabo correctamente cuando el prompt se ve antecedido por (venv), lo que indica que se ha activado el entorno virtual.
 
   <br>
 
-**3. Instalación de Django   <br>**
+### Instalación de Dependencias
+A continuación se presentan dos opciones, descargar los últimos programas necesarios manualmente, o hacerlo a partir del archivo _requirements.txt_, disponible en el repositorio. <br>
+
+<br>
+
+_**Instalación Manual**_ <br>
+
+**1. Instalación de Django   <br>**
    Descargamos el framework con el gestor de paquetes pip:   <br>
    `$ pip install django==<version>`   <br>
-   En <version> se debe reemplazar la versión que se desea instalar; igualmente, es posible omitir desde los signos de igualdad en adelante si no desea especificarla. Por nuestra parte, utilizamos la versión 5.1.2.
+   En _version_ se debe reemplazar la versión que se desea instalar; igualmente, es posible omitir desde los signos de igualdad en adelante si no desea especificarla. Por nuestra parte, utilizamos la versión 5.1.2.
 	
    Verificamos la correcta instalación mediante el comando:   <br>
    `$ django-admin --version`
+
+  <br>
+
+**2. Instalación de Psycopg   <br>**
+   En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
+   `$ pip install psycopg`
+
+   Con ello, podemos abandonar el entorno virtual y volver al entorno global.   <br>
+   `deactivate`
+
+  <br>
+
+_**Requirements.txt**_ <br>
+   Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>
+   `pip install -r requirements.txt` <br>
+   Esto instalará todos los programas necesarios para el funcionamiento del proyecto base. Como se mencionó previamente, se recomienda ejecutarlo de manera aislada en cuanto evitamos conflictos entre proyectos,
 
   <br>
 
@@ -74,16 +95,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 
 ## Configuración Inicial de la Base de Datos:
 
-**1. Instalación de Psycopg   <br>**
-   En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
-   `$ pip install psycopg`
-
-   Con ello, podemos abandonar el entorno virtual y volver al entorno global.   <br>
-   `deactivate`
-
-  <br>
-
-**2. Creación de usuario en PostgreSQL   <br>**
+**1. Creación de usuario en PostgreSQL   <br>**
    Accedemos a la shell de Postgre e ingresamos la siguiente consulta para crear un usuario, el cual definiremos como dueño de la base de datos del proyecto:   <br>
    `# CREATE USER <usuario> WITH PASSWORD '<contraseña>';`   <br>
 
@@ -93,7 +105,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 	
   <br>
 
-**3. Creación de base de datos Sources en PostgreSQL   <br>**
+**2. Creación de base de datos Sources en PostgreSQL   <br>**
    De la misma manera, ingresamos la siguiente consulta. En usuario hemos de reemplazar por el nombre del usuario recién creado:   <br>
    `# CREATE DATABASE Sources OWNER <usuario>;`   <br>
 

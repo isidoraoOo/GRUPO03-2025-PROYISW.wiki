@@ -31,6 +31,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 
 ***
 
+<br>
 
 ## Configuración Inicial del Proyecto:
 

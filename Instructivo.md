@@ -56,14 +56,14 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 
   <br>
 
-### Instalación de Dependencias
+**3. Instalación de Dependencias**
 A continuación se presentan dos opciones, descargar los últimos programas necesarios manualmente, o hacerlo a partir del archivo _requirements.txt_, disponible en el repositorio. <br>
 
 <br>
 
 _**Instalación Manual**_ <br>
 
-**1. Instalación de Django   <br>**
+* Instalación de Django   <br>
    Descargamos el framework con el gestor de paquetes pip:   <br>
    `$ pip install django==<version>`   <br>
    En _version_ se debe reemplazar la versión que se desea instalar; igualmente, es posible omitir desde los signos de igualdad en adelante si no desea especificarla. Por nuestra parte, utilizamos la versión 5.1.2.
@@ -73,7 +73,7 @@ _**Instalación Manual**_ <br>
 
   <br>
 
-**2. Instalación de Psycopg   <br>**
+* Instalación de Psycopg   <br>
    En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
    `$ pip install psycopg`
 

@@ -34,3 +34,11 @@ Cuando un nuevo usuario requiere acceso, el administrador —en este caso, el di
 Luego, los usuarios ingresan al sistema autenticándose en el login de la página exitosamente, con lo que se les conceden las facultades pertinentes a su rol, permitiéndoles únicamente el acceso a las funcionalidades autorizadas.
 
 [![H4-drawio.png](https://i.postimg.cc/ZRsVfwQ7/H4-drawio.png)](https://postimg.cc/7G73hnw0)
+
+***
+
+### Diagrama de Secuencia 5
++ [Historia de usuario 5](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/8#issue-2641312394)<br>
+El diagrama corresponde a la quinta funcionalidad de la aplicación, la cual corresponde al almacenamiento de solicitudes pasadas. Al momento de ingresar una solicitud, se van almacenando los parámetros ingresados, el listado de fuentes seleccionadas y sus respectivos resúmenes, lo que le permite al usuario consultar dicha información posteriormente.
+
+[![H5-drawio.png](https://i.postimg.cc/VvRYssRH/H5-drawio.png)](https://postimg.cc/CnRymg9j)

@@ -44,11 +44,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
 **2. Crear y activar el entorno virtual de python   <br>**
    El siguiente paso es opcional. Este nos permite trabajar dentro de un entorno virtual en lugar del entorno global, así aislamos las dependencias para evitar conflictos entre proyectos y proteger el sistema operativo. Teniendo ello en cuenta, recomendamos llevarlo a cabo, sin embargo, ha sido probado en entorno global tanto como en virtual por miembros del equipo.   <br>
 
-   En el directorio del proyecto se debe crear un nuevo entorno virtual Python llamado venv, el comando para crearlo es:   <br>
-   `$ python -m _herramienta_ venv`  <br>
-   Simplemente se debe reemplazar _herramienta_ con venv o la alternativa elegida. Para este ejemplo usamos venv.
-	
-   Lo activamos con la siguiente línea, dependiendo si nos encontramos en Linux o Windows, respectivamente: <br>
+   En el repositorio se incluye un entorno virtual creado con venv. Lo activamos con la siguiente línea, dependiendo si nos encontramos en Linux o Windows, respectivamente: <br>
    `$ source venv/bin/activate` <br>
    `$ venv/Scripts/activate` <br>
 
@@ -87,7 +83,7 @@ _**Instalación Manual**_ <br>
 
 _**Requirements.txt**_ <br>
    Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>
-   `pip install -r requirements.txt` <br>
+   `$ pip install -r requirements.txt` <br>
    Esto instalará todos los programas necesarios para el funcionamiento del proyecto base. Como se mencionó previamente, se recomienda ejecutarlo de manera aislada en cuanto evitamos conflictos entre proyectos,
 
   <br>

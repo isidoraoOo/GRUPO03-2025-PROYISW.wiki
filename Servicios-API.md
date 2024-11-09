@@ -36,24 +36,6 @@ Este servicio ofrece un mapa interactivo donde los usuarios pueden buscar especi
   - Un mapa interactivo que muestra los marcadores de las ocurrencias encontradas.
   - Información detallada de cada registro (especie, país, fecha) cuando se hace clic en los marcadores.
 
-#### Ejemplo de Interacción:
-1. El usuario introduce el nombre de una especie, como "Homo sapiens", y hace clic en "Buscar".
-2. El servicio hace una petición GET a https://api.gbif.org/v1/occurrence/search.
-3. Se muestran los marcadores en el mapa, centrados en la ubicación de las ocurrencias.
-
-#### Ejemplo de Código de Solicitud:
-javascript <br>
-fetch(`https://api.gbif.org/v1/occurrence/search?scientificName=Homo+sapiens&limit=20`)
-
-
-#### Ejemplo de Salida:
-- *Marcadores*: Localizaciones en el mapa con información de la especie.
-- *Popups de Detalle*:
-  html
-  <strong>Especie:</strong> Homo sapiens<br>
-  <strong>País:</strong> España<br>
-  <strong>Fecha:</strong> 2024-01-01
-
 ***
 
 ### Valor para VIGIFIA 

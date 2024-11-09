@@ -79,6 +79,12 @@ _**Instalación Manual**_ <br>
 
   <br>
 
+* Instalación de Django REST Framework <br>
+   Para el uso de servicios en el proyecto, descargamos el framework que nos permitirá construir proyectos software bajo la arquitectura REST, además de realizar pruebas sobre las operaciones HTTP mediante una interfaz administrativa:  <br>
+   `$  pip install djangorestframework` <br>
+
+  <br>
+
 _**Requirements.txt**_ <br>
    Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>
    `pip install -r requirements.txt` <br>

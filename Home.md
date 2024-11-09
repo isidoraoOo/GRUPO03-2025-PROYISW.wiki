@@ -19,4 +19,4 @@ El proyecto se realizará siguiendo el foco metodológico de trabajo iterativo e
 + **[Diagramas de secuencia](Diagramas-de-secuencia)**
 
 ## Servicios:
-+ **[Implementación de la API](implementacion_api)**
++ **[Implementación de la API](Servicios-api)**

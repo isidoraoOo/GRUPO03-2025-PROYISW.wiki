@@ -46,7 +46,7 @@ El diagrama corresponde a la quinta funcionalidad de la aplicación, la cual cor
 ***
 
 ### Diagrama de secuencia 6
-+ [Historia de ususario 6](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/11#issue-2692233713)<br>
++ [Historia de usuario 6](https://github.com/isidoraoOo/GRUPO03-2024-PROYINF/issues/11#issue-2692233713)<br>
 En el diagrama se representa la sexta historia de usuario, enfocada en el apartado de novedades con el que contará el software. Al momento de ingresar a la aplicación, el usuario puede ver un apartado de útlimas noticias referentes al rubro agrícola. Luego, si alguna de ellas es de su interés, puede hacer "click" sobre ella y la aplicación se encargará de redireccionarlo a la fuente de origen.
 
-![HU6](https://i.postimg.cc/Gh9Dvpc1/Historia-de-usuario-6-drawio.png)
+![HU6](https://i.postimg.cc/qqYM04hP/HU-6.jpg)

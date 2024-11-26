@@ -23,3 +23,4 @@ El proyecto se realizará siguiendo el foco metodológico de trabajo iterativo e
 
 ## Resultados Finales:
 + **[Resultados](resultados-finales)**
++ [Video final del proyecto vigifia](https://youtu.be/p7R-q1UohJ8)

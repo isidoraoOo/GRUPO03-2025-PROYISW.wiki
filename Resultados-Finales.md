@@ -5,7 +5,7 @@ El objetivo principal de nuestro proyecto se fundamenta en la optimización de l
 > * Asignación de roles y permisos
 > * Archivo de solicitudes pasadas
 > * Blog de noticias actuales
-Lamentablemente, no logramos alcanzar a implementarlas todas de manera idónea en el resultado final. 
+Lamentablemente, no logramos alcanzar a implementar todas de manera idónea en el resultado final. 
 
  <br>
 Algunos aspectos que lograron ser trabajados corresponden a la conexión de la plataforma con una base de datos, de forma tal que la aplicación permite ingresar registros dentro de las tablas correspondientes, con sus diversos atributos según es adecuado, además de recuperar la información de ellas y mostrarla en la aplicación; más específicamente, se recupera una selección de tuplas filtradas en función de las categorías indicadas en el buscador de la plataforma web. 

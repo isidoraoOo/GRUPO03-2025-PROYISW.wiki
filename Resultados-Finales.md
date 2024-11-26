@@ -15,6 +15,5 @@ Así mismo, fue posible conectar las interfaces de APIS con nuestra aplicación.
 Esto nos lleva a concluir que, a pesar de las dificultades en el desarrollo, principalmente causadas por la implementación de algunas API's y la integración de una IA capaz de generar resúmenes a partir de las diferentes fuentes ingresadas en la plataforma, el proceso nos permitió poner en práctica los distintos contenidos y las pautas de diseño vistas en clases. Como grupo, consideramos que el proyecto nos otorgó un valioso conocimiento sobre frameworks, trabajo colaborativo y la importancia de seguir el enfoque MTV (Model-Template-View) en el caso del framework utilizado que es Django. Este aprendizaje representa un gran avance en nuestra comprensión de los conceptos estudiados en el ramo de *Análisis y Diseño de Software* (INF236).
 
 <br>
-<br>
 A continuación, el enlace a la matriz de trazabilidad:
 https://docs.google.com/spreadsheets/d/1REPdXGDNdgzCfHmGjrqlLOrzyqiJM22Bjqqjuj1_B5w/edit?usp=drivesdk

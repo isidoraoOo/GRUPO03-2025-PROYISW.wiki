@@ -80,6 +80,25 @@ _**Instalación Manual**_ <br>
    `$  pip install djangorestframework` <br>
 
   <br>
+ 
+* Instalación de Pillow <br>
+  Para la implementación del blog, necesitamos descargar la herramienta Pillow con el comando: <br>
+  `python -m pip install Pillow (para blog)` <br>
+
+<br>
+
+ * Instalación de Rust <br>
+   En la [Página Web de Rustup](https://rustup.rs/), seguir las instrucciones correspondientes para obtener el instalador en la máquina anfitriona; este nos permitirá instalar el lenguaje de instalación Rust. <br>
+
+<br>
+
+ * Instalación de dependencias relacionadas a la sección de noticias <br>
+ `pip install beautifulsoup4 newspaper3k transformers` <br>
+ `pip install --upgrade newspaper3k` <br>
+ `pip install lxml_html_clean` <br>
+ `pip install tensorflow` <br>
+
+<br>
 
 _**Requirements.txt**_ <br>
    Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>

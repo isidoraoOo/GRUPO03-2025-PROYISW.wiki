@@ -81,6 +81,12 @@ _**Instalación Manual**_ <br>
 
   <br>
  
+* Instalación de Request <br>
+  Corresponde a una biblioteca de Python que facilita realizar solicitudes HTTP de manera sencilla y amigable, la cual usamos para interactuar con APIs, descargar contenido web, o enviar datos.<br>
+   `pip install requests` <br>
+
+<br>
+
 * Instalación de Pillow <br>
   Para la implementación del blog, necesitamos descargar la herramienta Pillow con el comando: <br>
   `python -m pip install Pillow (para blog)` <br>

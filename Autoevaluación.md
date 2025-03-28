@@ -1,9 +1,9 @@
 ## Oportunidades:
+**Quinto estado: _Addressed_**
+
 <p>
+Se ha desarrollado una solución funcional y usable que aborda la necesidad identificada, cumpliendo de esta manera los requisitos establecidos. Además, el software ha sido evaluado como solución al problema y está aprobado para lanzarse en un entorno de producción, pero aún no se ha implementado en un entorno donde los usuarios finales puedan utilizar el software y sea posible generar beneficios a partir de su uso.
 </p> <br>
-
-
-***
 
 
 ## Stakeholders:
@@ -22,34 +22,47 @@ Se identifican las partes interesadas en el desarrollo –como programadores, bi
 Suposiciones clave: Se espera que los usuarios finales tengan acceso a internet estable para recibir los boletines. Y se asume que las fuentes de información seguirán disponibles y accesibles para la extracción de datos.
 </p> <br>
 
-***
 
 ## Sistema de Software:
+**Cuarto estado: _Ready_**
+
 <p>
+El software se encuentra terminado, probado y listo para su implementación en producción, eso quiere decir que:
+
+* Se puede ejecutar sin errores
+*  Tiene sus funcionalidades principales terminadas
+*  Se conecta correctamente a la BD PostgreSQL
+*  Está preparado para ser desplegado en un servidor público en el futuro
+
+Sin embargo, no se encuentra en el estado “operacional” debido a que no está siendo utilizado por usuarios finales en un entorno de producción (como una URL pública).
 </p> <br>
 
 
-***
-
 ## Equipo
-**Tercer Estado: _Collaborating_**
+**Tercer estado: _Collaborating_**
 <br>
 
 <p>
 La misión del equipo se establece al inicio del proyecto mediante la definición de objetivos y criterios de éxito, los cuales tienen por fin declarar el propósito del trabajo y guiar el desarrollo del software. En ello, se entiende que existen limitaciones a nivel de conocimiento y habilidades en el equipo, además de limitaciones de tipo financieras, de tiempo, y que existen además plazos establecidos, marcos teóricos, tecnologías y resultados a los que hay que atenerse. 
 De esta forma, se fijan las responsabilidades y las competencias que cada integrante debe poseer, además del compromiso que existe para con ello. A lo largo de la práctica se fue interiorizando el modo de colaboración, liderazgo, y crecimiento del grupo. Los integrantes se conocen, aprenden las maneras de trabajar del resto, y adoptan un papel propio dentro de la dinámica que se va generando.
 Finalmente, el equipo se encuentra en un estado donde colabora activamente en pos de un objetivo común –el desarrollo de la aplicación–. Existe un ambiente ameno y honesto entre los miembros, quienes se conocen y tienen la confianza y responsabilidad necesarias para trabajar unánimemente.
-</p>
-
-
-***
+</p><br>
 
 
 ## Trabajo:
+**Tercer estado: _Started_**
+
 <p>
+El equipo cuenta con una idea clara del resultado esperado teniendo en cuenta las limitaciones con las que se cuenta. A partir de un plan realista, se empezó a trabajar en el desarrollo del proyecto. El trabajo fue separado en partes y repartido entre los integrantes del equipo para empezar a trabajar productivamente; se identificaron diferentes tareas y se destacó su prioridad. Estas últimas se organizan en una tabla, donde se ordenan según estado: Pendientes, en proceso y finalizadas. 
 </p> <br>
 
 
 ## Forma de Trabajo:
+**Primer estado: _Principles established_**
+
 <p>
+Los principios del equipo, tales como la adaptabilidad, la responsabilidad y la colaboración, están claramente marcados en la forma de trabajo, así también como las limitaciones que existen, entre ellas: poco margen de tiempo y dificultad de hacer un proyecto de mayor alcance, además de las limitaciones de hardware. Son comprendidas y aceptadas las herramientas (ej.: framework Django) que serán necesarias para el posterior desarrollo de la aplicación. Se analizó el proyecto para concluir desde que punto abordar el problema y en qué contexto éste se sitúa. Se reconoce la necesidad de prácticas para que el trabajo se dé de la manera más agradable y productiva posible. Se entiende, finalmente, las limitaciones que es uso de las herramientas y prácticas a emplear pueden traer consigo.
+
+Para alcanzar el siguiente estado “Foundation established” se gestionará una reunión donde se analizarán y seleccionarán las prácticas y herramientas que el equipo considere las más adecuadas para el trabajo. Entre ellas, se identificarán aquellas que nos ean negociables. 
+A su vez, se tomará en consideración los recursos con los que cuenta el equipo, y la capacidad que tiene este mismo. Luego, se compararán estos dos elementos con lo que se considera necesario para el desarrollo de la aplicación para posteriormente estudiar cómo la diferencia entre disponibilidad y necesidad podría afectar el proyecto.
 </p> <br>

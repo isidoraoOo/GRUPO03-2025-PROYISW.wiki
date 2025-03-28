@@ -62,7 +62,4 @@ El equipo cuenta con una idea clara del resultado esperado teniendo en cuenta la
 
 <p>
 Los principios del equipo, tales como la adaptabilidad, la responsabilidad y la colaboración, están claramente marcados en la forma de trabajo, así también como las limitaciones que existen, entre ellas: poco margen de tiempo y dificultad de hacer un proyecto de mayor alcance, además de las limitaciones de hardware. Son comprendidas y aceptadas las herramientas (ej.: framework Django) que serán necesarias para el posterior desarrollo de la aplicación. Se analizó el proyecto para concluir desde que punto abordar el problema y en qué contexto éste se sitúa. Se reconoce la necesidad de prácticas para que el trabajo se dé de la manera más agradable y productiva posible. Se entiende, finalmente, las limitaciones que es uso de las herramientas y prácticas a emplear pueden traer consigo.
-
-Para alcanzar el siguiente estado “Foundation established” se gestionará una reunión donde se analizarán y seleccionarán las prácticas y herramientas que el equipo considere las más adecuadas para el trabajo. Entre ellas, se identificarán aquellas que nos ean negociables. 
-A su vez, se tomará en consideración los recursos con los que cuenta el equipo, y la capacidad que tiene este mismo. Luego, se compararán estos dos elementos con lo que se considera necesario para el desarrollo de la aplicación para posteriormente estudiar cómo la diferencia entre disponibilidad y necesidad podría afectar el proyecto.
 </p> <br>

@@ -9,7 +9,10 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 
 # 2025:1 | Ingeniería de Software
 
-## Informe
+## Hito 1
++ **[Autoevaluación](Autoevaluación)**
++ **[Alphas Prioritarios](Alphas-Prioritarios)**
++ **[Identificación y Priorización de Riesgos](Riesgos)**
 
 ***
 

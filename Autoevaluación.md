@@ -20,9 +20,10 @@ flamf
 ***
 
 ## Equipo
+**Tercer Estado: _Collaborating_**
 <br>
 
-**Tercer Estado: _Collaborating_**
+<p>
 La misión del equipo se establece al inicio del proyecto mediante la definición de objetivos y criterios de éxito, los cuales tienen por fin declarar el propósito del trabajo y guiar el desarrollo del software. En ello, se entiende que existen limitaciones a nivel de conocimiento y habilidades en el equipo, además de limitaciones de tipo financieras, de tiempo, y que existen además plazos establecidos, marcos teóricos, tecnologías y resultados a los que hay que atenerse. 
 De esta forma, se fijan las responsabilidades y las competencias que cada integrante debe poseer, además del compromiso que existe para con ello. A lo largo de la práctica se fue interiorizando el modo de colaboración, liderazgo, y crecimiento del grupo. Los integrantes se conocen, aprenden las maneras de trabajar del resto, y adoptan un papel propio dentro de la dinámica que se va generando.
 Finalmente, el equipo se encuentra en un estado donde colabora activamente en pos de un objetivo común –el desarrollo de la aplicación–. Existe un ambiente ameno y honesto entre los miembros, quienes se conocen y tienen la confianza y responsabilidad necesarias para trabajar unánimemente.

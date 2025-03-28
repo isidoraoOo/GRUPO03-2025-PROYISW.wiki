@@ -6,9 +6,9 @@ El proyecto VIGIFIA tiene como objetivo brindar información seleccionada y anal
 
 <p>
 Actualmente la empresa FIA realiza esta labor generando los boletines de vigilancia e inteligencia en innovación de manera completamente manual, en consecuencia, la creación de cada boletín toma en promedio 3 meses. A causa de ello, el presente proyecto busca optimizar y reducir estos tiempos a través de un software.
+</p>
 
 # 2025:1 | Ingeniería de Software
-</p>
 
 ## Hito 1
 + **[Autoevaluación](Autoevaluación)**
@@ -18,7 +18,6 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 ***
 
 # 2024:2 | Análisis de Software
-</p>
 
 ## Hito 1
 + **[Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-exito)**

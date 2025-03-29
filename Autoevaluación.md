@@ -24,17 +24,11 @@ Suposiciones clave: Se espera que los usuarios finales tengan acceso a internet 
 
 
 ## Sistema de Software:
-**Cuarto estado: _Ready_**
+**Segundo estado: _Demonstrable_**
 
 <p>
-El software se encuentra terminado, probado y listo para su implementación en producción, eso quiere decir que:
+Las principales funcionalidades del software han sido implementadas y pueden ejecutarse en un entorno de desarrollo con Django y PostgreSQL. La arquitectura del sistema ha sido demostrada y validada para su propósito, asegurando que satisface los requisitos establecidos. Su funcionamiento puede ser probado y mostrado a los stakeholders, quienes pueden evaluar su desempeño y estructura. Además, se han probado las interfaces críticas y la integración con la base de datos de PostgreSQL. Sin Embargo, aún no ha sido optimizado ni preparado para su implementación en un entorno de producción.
 
-* Se puede ejecutar sin errores
-*  Tiene sus funcionalidades principales terminadas
-*  Se conecta correctamente a la BD PostgreSQL
-*  Está preparado para ser desplegado en un servidor público en el futuro
-
-Sin embargo, no se encuentra en el estado “operacional” debido a que no está siendo utilizado por usuarios finales en un entorno de producción (como una URL pública).
 </p> <br>
 
 

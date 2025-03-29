@@ -28,8 +28,6 @@
 * **Estado del riesgo**: Activo y no mitigado.
 
 # Priorización de Riesgos
-Puesto que identificamos tres riesgos de alto impacto y probabilidad, priorizamos aquellos que, en caso de ocurrir, afectarían negativamente al resto de riesgos, empeorando su probabilidad y/o impacto. Particularmente, una alta complejidad de requisitos, sumado a la inexperiencia del equipo, requiere más tiempo de desarrollo, en cuanto se suman los tiempos de aprendizaje, familiarización con las herramientas como lo son la implementación de API's, frameworks e IA.
-Además, como grupo valoramos la calidad del producto entregado por sobre la puntualidad en la entrega de este, lo que también juega un rol esencial en su prioridad para el equipo.
 
 1.- Entrega fuera del tiempo estimado.
 
@@ -38,3 +36,6 @@ Además, como grupo valoramos la calidad del producto entregado por sobre la pun
 3.- Falta de claridad en los roles del equipo.
 
 4.- Escasa comunicación con el cliente.
+
+Puesto que identificamos tres riesgos de alto impacto y probabilidad, priorizamos aquellos que, en caso de ocurrir, afectarían negativamente al resto de riesgos, empeorando su probabilidad y/o impacto. Particularmente, una alta complejidad de requisitos, sumado a la inexperiencia del equipo, requiere más tiempo de desarrollo, en cuanto se suman los tiempos de aprendizaje, familiarización con las herramientas como lo son la implementación de API's, frameworks e IA.
+Además, como grupo valoramos la calidad del producto entregado por sobre la puntualidad en la entrega de este, lo que también juega un rol esencial en su prioridad para el equipo.

@@ -28,3 +28,12 @@
 * **Estado del riesgo**: Activo y no mitigado.
 
 # Priorización de Riesgos
+Puesto que identificamos tres riesgos de alto impacto y probabilidad, priorizamos aquellos que, en caso de ocurrir, afectarían negativamente al resto de riesgos, empeorando su probabilidad y/o impacto.
+
+1.- Entrega fuera del tiempo estimado.
+
+2.- Complejidad al implementar algún requisito.
+
+3.- Falta de claridad en los roles del equipo.
+
+### 4.- Escasa comunicación con el cliente.

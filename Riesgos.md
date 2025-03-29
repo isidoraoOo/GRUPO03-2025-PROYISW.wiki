@@ -17,7 +17,7 @@
 * **Objetivo afectado**: Cumplir con las expectativas del cliente.
 * **Impacto**: Alto. Las consecuencias serán significativas, pues no se logrará el resultado que se espera en el tiempo esperado.
 * **Probabilidad**: Alta. La falta de requisitos a la fecha y la escasa comunicación con el cliente significan una demora en el desarrollo del producto.
-* **Medidas de mitigación**: No hay medidas de mitigación debido a que no depende del equipo.
+* **Medidas de mitigación**: Dedicar cierta cantidad de horas semanales en el desarrollo y enfatizar la organización del equipo, de manera que el desarrollo de la aplicación se pueda dar de la manera más productiva posible. 
 * **Estado del riesgo**: Activo y no mitigado.
 
 ## 4. Complejidad al implementar algún requisito

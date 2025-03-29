@@ -20,11 +20,11 @@
 * **Medidas de mitigación**: No hay medidas de mitigación debido a que no depende del equipo.
 * **Estado del riesgo**: Activo y no mitigado.
 
-## 4. Riesgo
-* **Objetivo afectado**: 
-* **Impacto**: 
-* **Probabilidad**: 
-* **Medidas de mitigación**: 
-* **Estado del riesgo**: 
+## 4. Complejidad al implementar algún requisito
+* **Objetivo afectado**: Valor para los stakeholders y completitud del software.
+* **Impacto**: Alto. Trae consigo consecuencias que afectan la finalización del software y perdida de valor para los stakeholders, provocando que nunca se llegue a pasar a producción y generando una pérdida para la empresa.
+* **Probabilidad**: Alta. Debido a la falta de experiencia del equipo a cargo del desarrollo, el desconocimiento por parte de los stakeholders del alcance que podemos lograr y el limitado tiempo de trabajo resulta más probable que hayan requisitos que no se puedan concretar.
+* **Medidas de mitigación**: No hay medidas de mitigación, ya que dependerá de la futura reunión con los stakeholders para hablar sobre los avances y próximos requisitos.
+* **Estado del riesgo**: Activo y no mitigado.
 
 # Priorización de Riesgos

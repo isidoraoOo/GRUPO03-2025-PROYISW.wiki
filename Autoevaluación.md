@@ -2,7 +2,7 @@
 **Quinto estado: _Addressed_**
 
 <p>
-Se ha desarrollado una solución funcional y usable que aborda la necesidad identificada, cumpliendo de esta manera los requisitos establecidos. Además, el software ha sido evaluado como solución al problema y está aprobado para lanzarse en un entorno de producción, pero aún no se ha implementado en un entorno donde los usuarios finales puedan utilizar el software y sea posible generar beneficios a partir de su uso.
+Se ha desarrollado una solución funcional y usable que aborda la necesidad identificada, cumpliendo con los requisitos establecidos. Además, el software ha sido validado como solución al problema. Sin embargo, aunque está aprobado para su posible implementación en producción, aún no ha sido implementado en un entorno donde los usuarios finales puedan utilizar el software y sea posible generar beneficios a partir de su uso.
 </p> <br>
 
 

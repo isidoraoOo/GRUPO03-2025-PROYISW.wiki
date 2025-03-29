@@ -36,4 +36,4 @@ Puesto que identificamos tres riesgos de alto impacto y probabilidad, priorizamo
 
 3.- Falta de claridad en los roles del equipo.
 
-### 4.- Escasa comunicación con el cliente.
+4.- Escasa comunicación con el cliente.

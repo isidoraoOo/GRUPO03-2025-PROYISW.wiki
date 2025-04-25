@@ -1,5 +1,5 @@
 El cliente solicitó una plataforma web que genere boletines temáticos automáticamente a partir de la integración y recopilación de información.
-El sistema se debe contener los siguientes pilares:
+El sistema debe contener los siguientes pilares:
 
 Respecto a los requisitos funcionales:
 1. Recopilación de datos. El cliente propone que esto sea a través de fuentes de datos científicas y/o importando datos externos. Se sugiere que el sistema sea capaz de monitorear tendencias agrícolas, y agregar una funcionalidad de notificaciones para usuarios.

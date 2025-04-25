@@ -6,11 +6,7 @@
 ### **Actores:**
 <p>
 
-Hemos agregado un nuevo actor, "Fuentes externas". <br>
-- Usuario: encargados de las fuentes de información/ bibliotecóloga <br>
-- Fuentes de información <br>
-- Dirección / Administración <br>
-- Fuentes externas <br>
+Se mantienen los actores planteados anteriormente.
 
 </p>
 
@@ -18,11 +14,12 @@ Hemos agregado un nuevo actor, "Fuentes externas". <br>
 
 <p>
 
-![](https://github.com/Ponquesitoo/A-D/blob/05477ed3a7a06c119edfdd4f9a8d2e69e620b9b4/Images/diagrama_contexto_ISW.png)<br><br>
+![](https://github.com/Ponquesitoo/A-D/blob/109e1c4f413b1fb9b5305331b6b61b423662f9bb/Images/diagrama_contexto_ISW.png)
 
-### Especificaciones:
-Se mantendrá las especificaciones planteadas anteriormente, agregándose la correspondiente al nuevo actor.
-- Fuentes externas: El software VIGIFIA ahora puede recibir información desde archivos estructurados (CSV, Excel, JSON). Esta funcionalidad permite ampliar la base de datos de fuentes sin ingreso manual, facilitando la actualización y mantención del contenido.
+### Actualización:
+
+Se actualizaron los tipos de datos que pueden ser procesados por el software VIGIFIA.
+
 </p>
 
 ***

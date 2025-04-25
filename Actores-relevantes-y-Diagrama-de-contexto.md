@@ -6,7 +6,11 @@
 ### **Actores:**
 <p>
 
-Seguimos manteniendo los mismos actores definidos anteriormente.
+Hemos agregado un nuevo actor, "Fuentes externas". <br>
+- Usuario: encargados de las fuentes de información/ bibliotecóloga <br>
+- Fuentes de información <br>
+- Dirección / Administración <br>
+- Fuentes externas <br>
 
 </p>
 
@@ -14,8 +18,11 @@ Seguimos manteniendo los mismos actores definidos anteriormente.
 
 <p>
 
-Dado que el contexto no ha cambiado con las nuevas HU, se mantiene el mismo diagrama de contexto.
+![](https://github.com/Ponquesitoo/A-D/blob/05477ed3a7a06c119edfdd4f9a8d2e69e620b9b4/Images/diagrama_contexto_ISW.png)<br><br>
 
+### Especificaciones:
+Se mantendrá las especificaciones planteadas anteriormente, agregándose la correspondiente al nuevo actor.
+- Fuentes externas: El software VIGIFIA ahora puede recibir información desde archivos estructurados (CSV, Excel, JSON). Esta funcionalidad permite ampliar la base de datos de fuentes sin ingreso manual, facilitando la actualización y mantención del contenido.
 </p>
 
 ***
@@ -25,7 +32,6 @@ Dado que el contexto no ha cambiado con las nuevas HU, se mantiene el mismo diag
 
 ### **Actores:**
 <p>
-
 - Usuario: encargados de las fuentes de información/ bibliotecóloga <br>
 - Fuentes de información <br>
 - Dirección / Administración <br>

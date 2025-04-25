@@ -16,11 +16,11 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 + **[Identificación y Priorización de Riesgos](Riesgos)**
 
 ## Hito 2
-+ **[Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)**
-+ **[Modelo de dominio](Modelo-de-dominio)**
++ **[Análisis de Impacto](Análisis-de-Impacto)**
+> + **[Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)**
+> + **[Modelo de dominio](Modelo-de-dominio)**
 + **[Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)**
 + **[Escala de Estimación - Story Points y Human Hours](Escala-de-Estimación)**
-+ **[Análisis de Impacto](Análisis-de-Impacto)**
 
 
 ***

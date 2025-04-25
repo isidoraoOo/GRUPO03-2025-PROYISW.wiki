@@ -46,6 +46,5 @@ Se actualizaron los tipos de datos que pueden ser procesados por el software VIG
 + Bibliotecólogas: Son las encargadas de ingresar las distintas fuentes de información con las que trabajara el software.<br>
 
 + Fuentes de información: El software VIGIFIA, extraerá las ideas principales de cada fuente de información, dependiendo de los parámetros que haya ingresado la dirección, y filtrando las mejores ideas extraídas el software las almacenara para la posterior generación de boletín.<br>
-OBS: Esto funciona, debido a que las fuentes de información están almacenadas en un .txt, externo al software VIGIFIA, se adopta este enfoque para facilitar la modificación de fuentes de información.<br>
 
 + Boletín: El boletín es generado por el software VIGIFIA, y este contiene diversos tipos de información de diferentes fuentes, y una vez creado estará visible para cualquier persona en la pagina web.

@@ -1,4 +1,26 @@
 **[Home](Home)**
+
+# 2025-01 | Ingeniería de Software
+## Actores relevantes y Diagrama de contexto:
+
+### **Actores:**
+<p>
+
+Seguimos manteniendo los mismos actores definidos anteriormente.
+
+</p>
+
+### **Diagrama de Contexto:**
+
+<p>
+
+Dado que el contexto no ha cambiado con las nuevas HU, se mantiene el mismo diagrama de contexto.
+
+</p>
+
+***
+
+# 2024-02 | Análisis y Diseño de Software
 ## Actores relevantes y Diagrama de contexto:
 
 ### **Actores:**

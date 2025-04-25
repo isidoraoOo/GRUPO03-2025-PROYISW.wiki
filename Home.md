@@ -19,7 +19,7 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 + **[Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)**
 + **[Modelo de dominio](Modelo-de-dominio)**
 + **[Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)**
-+ **[Escala de Estimación - Story Points y Human Hours](Escala-de-Estimacion)**
++ **[Escala de Estimación - Story Points y Human Hours](Escala-de-Estimación)**
 
 
 ***

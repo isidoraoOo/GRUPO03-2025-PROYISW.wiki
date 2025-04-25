@@ -1,4 +1,4 @@
-### Escala Story Points 
+# Escala Story Points 
 
 <p>
 

@@ -59,7 +59,19 @@ _Documento PDF exitoso_
 > + Clave API válida
 > + El documento no excede el tamaño aceptado por la API
 
-**Caso de prueba negativo:**
+**Casos de prueba negativo:** <br>
+_Archivo no cargado_
+> Input:
+> + No se adjunta archivo.
+
+> Salida Esperada
+> + HTTPS 400 (Bad Request)
+> + Mensaje de error que indica que no se ha cargado ningún documento.
+
+> Contexto de ejecución
+> + El servidor valida la ausencia del campo _document_ en la solicitud multipart.
+
+
 _Archivo no reconocido_
 > Input:
 > + Archivo binario no soportado por la API (.exe, .zip)

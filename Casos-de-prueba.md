@@ -1,5 +1,7 @@
+La sección se compone de tres partes: las dos primeras describen los casos de prueba, mientras que la tercera presenta el registro de su ejecución utilizando el framework _unittest_. <br> 
+
 ## Traducción Manual
-#### Endpoint: “https://api.cognitive.microsofttranslator.com/translate”
+Endpoint: “https://api.cognitive.microsofttranslator.com/translate”
 
 **Casos de prueba positivos:** <br>
 _Traducción básica_
@@ -47,7 +49,7 @@ _Idioma inválido_
 ***
 
 ## Traducción de Documentos 
-#### Endpoint: “https://api.cognitive.microsofttranslator.com/doctranslation”
+Endpoint: “https://api.cognitive.microsofttranslator.com/doctranslation”
 
 **Caso de prueba positivo:** <br>
 _Documento PDF exitoso_
@@ -86,5 +88,12 @@ _Archivo no reconocido_
 > Contexto de ejecución
 > + El servicio valida el tipo de archivo antes de procesarlo.
 
+***
 
+## Capturas de Pantalla
 
+_**Translate**_ <br>
+![](https://i.postimg.cc/cJWSjVZc/Whats-App-Image-2025-05-20-at-17-54-56.jpg)
+
+_**Document Translate**_ <br>
+![](https://i.postimg.cc/LsxbT7s5/Screenshot-from-2025-05-20-21-02-38.png)

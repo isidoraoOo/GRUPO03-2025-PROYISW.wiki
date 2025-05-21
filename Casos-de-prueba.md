@@ -1,4 +1,4 @@
-La sección se compone de tres partes: las dos primeras describen los casos de prueba, mientras que la tercera presenta el registro de su ejecución utilizando el framework _unittest_. <br> 
+La sección se compone de tres partes: las dos primeras describen 3 casos de prueba por cada endpoint, mientras que la tercera presenta el registro de su ejecución utilizando el framework _unittest_. <br> 
 
 ## Traducción Manual
 Endpoint: “https://api.cognitive.microsofttranslator.com/translate”

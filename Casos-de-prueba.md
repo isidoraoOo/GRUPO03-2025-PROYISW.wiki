@@ -1,7 +1,7 @@
-
+## Traducción Manual
 #### Endpoint: “https://api.cognitive.microsofttranslator.com/translate”
 
-**Casos de prueba positivos:<br>**
+**Casos de prueba positivos:** <br>
 _Traducción básica_
 
 > Input:
@@ -30,7 +30,7 @@ _Cadena vacía_
 > + La API reconoce textos vacíos.
 
 
-**Caso de prueba negativo:**
+**Caso de prueba negativo:** <br>
 _Idioma inválido_
 > Input:
 > + body = [{"text": "Hello"}]
@@ -44,9 +44,12 @@ _Idioma inválido_
 > + Clave válida
 > + API no soporta el idioma dado en el parámetro
 
-### endpoint: “https://api.cognitive.microsofttranslator.com/doctranslation”
+***
 
-**Caso de prueba positivo:**
+## Traducción de Documentos 
+#### Endpoint: “https://api.cognitive.microsofttranslator.com/doctranslation”
+
+**Caso de prueba positivo:** <br>
 _Documento PDF exitoso_
 > Input:
 > + Archivo binario PDF (ej: doc.pdf) con texto en inglés)

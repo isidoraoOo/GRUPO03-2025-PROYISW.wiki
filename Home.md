@@ -23,8 +23,8 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 + **[Escala de Estimación - Story Points y Human Hours](Escala-de-Estimación)**
 
 ## Hito 3
-+ **[Documentación casos de prueba](Casos-de-prueba)**
-+ **[Trabajo realizado](Registro-del-trabajo-realizado)**
++ **[Casos de prueba](Casos-de-prueba)**
++ **[Registro del trabajo realizado](Registro-del-trabajo-realizado)**
 
 ***
 

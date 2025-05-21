@@ -96,4 +96,4 @@ _**Translate**_ <br>
 ![](https://i.postimg.cc/cJWSjVZc/Whats-App-Image-2025-05-20-at-17-54-56.jpg)
 
 _**Document Translate**_ <br>
-![](https://i.postimg.cc/LsxbT7s5/Screenshot-from-2025-05-20-21-02-38.png)
+![](https://i.postimg.cc/KvLLDMYg/Screenshot-from-2025-05-20-21-59-44.png)

@@ -24,6 +24,7 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 
 ## Hito 3
 + **[Documentación casos de prueba](Casos-de-prueba)**
++ **[Tabajo realizado](Registro-del-trabajo-realizado)**
 
 ***
 

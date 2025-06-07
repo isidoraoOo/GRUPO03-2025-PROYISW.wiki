@@ -12,7 +12,7 @@ El sistema debe ser capaz de trabajar con un volumen creciente de fuentes sin qu
 
 + **Decisiones de arquitectura:** 
   - Particionamiento horizontal de la base de datos.
-  - Arquitectura modular del proyecto.
+  - Implementación de arquitectura modular.
 
 
 ## Concern N°2

@@ -9,32 +9,49 @@ Visitar la organización del trabajo realizado en el siguiente enlace:
 ![](https://i.postimg.cc/8zL5j2b2/Screenshot-from-2025-05-20-22-17-25.png)
 
 
+***
+
+
 ###  Registro a 06 de junio de 2025
 
 **Identificación de concerns** <br>
 _Isidora_
 + Horas Persona: 3 horas
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se identifican y redactan 3 concerns de los stakeholders respecto al proyecto.
 
 **Concecuencias en los atributos de calidad y decisiones de arquitectura** <br>
 _María_
 + Horas Persona: 1/2 hora
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se estudia con qué atributos de calidad y aspectos de la arquitectura del proyecto se relacionan los concerns identificados, y de qué forma lo hacen.
 
 **Diseño y requisitos derivados de los concerns** <br>
 _Grupo_
 + Horas Persona: 1 hora
++ Ambito tarea: Diseño
++ Descripción del trabajo realizado: Se analiza cómo los concerns se traducen en requisitos y funcionalidades concretas para el proyecto, y se estudia cómo se abordan en los artefactos actuales o cómo se pueden abordar.
  
 **Trade-offs y riesgos** <br>
 _Rodrigo e Isidora_
-+ Horas persona: 2 horas
-
++ Horas Persona: 2 horas
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se analiza cómo la implementación de los requisitos y los cambios señalados favorecen ciertos atributos de calidad, pero empeoran otros o proponen nuevos riesgos.
+ 
 **Evaluación HUs** <br>
 _Rodrigo_
 + Horas Persona: 1/2 hora
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se evalua el trabajo realizado en el Hito 3, en base a las pruebas ejecutadas, el desempeño de la página web, y el análisis de arquitectura.
 
-**Actualización de artefactos y código** <br>
+**Actualización de artefactos** <br>
 _Alondra_
 + Horas Persona: 1/2 hora
++ Ambito tarea: Diseño
++ Descripción del trabajo realizado: Se modifican los artefactos e historias de usuario pertinentes para la solución propuesta.
 
 **Actualización de código** <br>
 _Rodrigo_
 + Horas Persona: 1 hora
++ Ambito tarea: Desarrollo
++ Descripción del trabajo realizado: Se mejora el manejo de la gestión de usuarios del sistema.

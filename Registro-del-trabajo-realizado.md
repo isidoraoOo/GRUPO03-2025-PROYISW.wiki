@@ -56,6 +56,16 @@ _Rodrigo_
 + Ambito tarea: Desarrollo
 + Descripción del trabajo realizado: Se mejora el manejo de la gestión de usuarios del sistema.
 
-**Modificaciones de código para concern de seguridad**
-![image](https://github.com/user-attachments/assets/2a9158ff-b9da-4391-b6c4-9b1b86e9869c)
-![image](https://github.com/user-attachments/assets/df7aa6c4-b8d9-4a49-86e4-58c550fe62d8)
+## Modificaciones de código para concern de seguridad
+
+Se realizaron ajustes en los templates y vistas para restringir el acceso según los permisos asignados a cada usuario, abordando así el concern de seguridad identificado en la evaluación de arquitectura.
+
+### Validación de permisos en template
+
+<img src="https://github.com/user-attachments/assets/2a9158ff-b9da-4391-b6c4-9b1b86e9869c" width="600"/>
+
+---
+
+### Protección en vista con decorador `@permission_required`
+
+<img src="https://github.com/user-attachments/assets/df7aa6c4-b8d9-4a49-86e4-58c550fe62d8" width="600"/>

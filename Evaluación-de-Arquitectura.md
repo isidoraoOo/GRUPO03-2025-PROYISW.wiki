@@ -1,4 +1,4 @@
-# Identificación de *Concerns*, el impacto en sus *atributos de calidad* y en las *decisiones de arquitectura*
+# Identificación de *Concerns*, el impacto en los *atributos de calidad* y en las *decisiones de arquitectura*
 
 ## Concern N°1
 El sistema debe ser capaz de trabajar con un volumen creciente de fuentes sin que la velocidad de respuesta del filtrado ni de la petición de fuentes se vea significativamente afectada. Por otra parte, eventualmente a los stakeholders les interesa que el sistema se amplíe en cuanto a funcionalidades, permitiendo la realización de boletines, integrando más herramientas de recopilación de datos, de procesamiento de información, entre otros.
@@ -11,8 +11,8 @@ El sistema debe ser capaz de trabajar con un volumen creciente de fuentes sin qu
   - Disponibilidad
 
 + **Decisiones de arquitectura:** 
-  - Implementar sistema de control de acceso.
-  - Separación de funcionalidades por roles y permisos.
+  - Particionamiento horizontal de la base de datos.
+  - Arquitectura modular del proyecto.
 
 
 ## Concern N°2

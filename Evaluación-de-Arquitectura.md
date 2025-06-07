@@ -106,3 +106,14 @@ Durante el Hito 3, se realizaron pruebas funcionales sobre las historias de usua
 
 # Modificaciones de artefactos y código
 
+## HU8 a modificar: Traducción Automática
+
+ + **Modificación a realizar**: Se propone migrar desde la versión gratuita a una API de traducción de pago proporcionada por Azure, la cual será financiada por la empresa FIA. Esta modificación permitirá superar las limitaciones actuales en términos de capacidad, velocidad y estabilidad del servicio de traducción. Para ello, será necesario realizar ajustes tanto en el backend (específicamente en views.py, donde se realiza la llamada a la API), como en el frontend, asegurando una correcta integración de la nueva funcionalidad para los usuarios.
+
++ **Rationale**: Esta decisión responde al concern de usabilidad y mejora la disponibilidad y confiabilidad del sistema. La versión gratuita de la API presenta restricciones de cuota y tiempos de respuesta variables, lo que afecta negativamente la experiencia del usuario final. La migración a un servicio más robusto garantiza una mejor respuesta, soporta mayor volumen de texto y permite ofrecer traducciones más eficientes y consistentes, especialmente en entornos de producción.
+
+## HU11 modificada: Gestión de Roles y Permisos
+
+ + **Modificación realizada**: Se incorporó la validación de permisos en el template y también para la [view.py](http://view.py/) en las aplicaciones de “enterSources” y “summaries”, mediante la instrucción ‘@permission_required’, evitando que los usuarios sin autorización puedan ejecutar funcionalidades como “Ingresar Fuentes” o “Realizar resúmenes”.
+
++ **Rationale**: Esta decisión surge como respuesta al concern de seguridad, identificado como crítico en la evaluación arquitectónica. Si bien la autenticación ya estaba implementada, la autorización por rol no estaba integrada de forma coherente en todas las capas del sistema. Al aplicar permisos a nivel de vistas y plantillas, se refuerza la protección contra accesos indebidos.

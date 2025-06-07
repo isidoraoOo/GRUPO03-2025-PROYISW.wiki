@@ -56,7 +56,7 @@ Por otra parte, nuestra aplicación se construye bajo una **arquitectura modular
 
 ### Concern N°2
 
-En cuanto al _concern #2_ no se deberá cambiar el actual diseño del sistema, ya que este incluye mecanismos adecuados para abordarlo, así como son la implementación de un sistema de autenticación (**LogIn**) y la separación de funcionalidades según roles de usuario, lo  que permite controlar el acceso a las distintas partes del sistema. 
+En cuanto al _concern #2_ no se deberá cambiar el actual diseño del sistema, ya que este incluye mecanismos adecuados para abordarlo, así como son la implementación de un sistema de autenticación (**LogIn**) y la separación de funcionalidades según roles de usuario, lo  que permite controlar el acceso a las distintas partes del sistema. Sin embargo, para la completitud de la seguridad, y para detectar errores o manipulaciones maliciosas, se decidió que es necesario implementar logs estructurados para rastrear acciones críticas. De esta forma, cuando un usuario realice un cambio que afecte los datos, esta acción queda registrada con su fecha, autor, dato afectado, y cambio realizado. 
 
 ### Concern N°3
 

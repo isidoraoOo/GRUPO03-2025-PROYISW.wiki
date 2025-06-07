@@ -42,15 +42,23 @@ La interfaz de usuario del sistema debe ser clara y fácil de usar, de manera qu
   - Diseño de interfaz intuitiva
 
 
-# Abordamiento
+# Análisis de diseño
 
-Actualmente se está usando la base de datos **PostgreSQL**, gestionada mediante **pgAdmin**. Para abordar el concern #1, será necesario aplicar una estrategia de **sharding** para poder distribuir los datos en varias tablas o bases de datos. Esto facilitará el escalado horizontal, permitiendo manejar un mayor volumen de datos sin comprometer el rendimiento.
+Se evaluará de forma individual cómo nuestro sistema actual aborda los requisitos que cada concern propone o, de ser necesario, los cambios que deben ser realizados para ello.
 
-Por otra parte, nuestra aplicación se construye bajo una **arquitectura modular** en conjunto a un **patrón MVT** (Model–View–Template), con el framework **Django** y el lenguaje de programación **Python**. El proyecto está dividido en módulos separados; aplicaciones que representan una única funcionalidad donde cada una tiene sus propios modelos, vistas, y templates. De esta forma, cada funcionalidad está aislada y se puede trabajar de forma independiente, favoreciendo la mantenibilidad y permitiendo que el sistema admita la adición de nuevas funcionalidades de forma sencilla, lo que permite abordar la última preocupación del concern #1. Esto no quita el hecho que todas las aplicaciones se despliegan en conjunto. 
+### Concern N°1
 
-En cuanto al concern #2 no se deberá cambiar el actual diseño del sistema, ya que este incluye mecanismos adecuados para abordarlo, así como son la implementación de un sistema de autenticación (**LogIn**) y la separación de funcionalidades según roles de usuario, lo  que permite controlar el acceso a las distintas partes del sistema. 
+Actualmente se está usando la base de datos **PostgreSQL**, gestionada mediante **pgAdmin**. Para abordar el _concern #1_, será necesario aplicar una estrategia de **sharding** para poder distribuir los datos en varias tablas o bases de datos. Esto facilitará el escalado horizontal, permitiendo manejar un mayor volumen de datos sin comprometer el rendimiento.
 
-Finalmente, para el concern #3, se deberán integrar APIs de traducción automática, permitiendo así el soporte multilingüe, además de modificaciones en front-end que no afectan de alguna forma las decisiones de arquitecturas del proyecto.
+Por otra parte, nuestra aplicación se construye bajo una **arquitectura modular** en conjunto a un **patrón MVT** (Model–View–Template), con el framework **Django** y el lenguaje de programación **Python**. El proyecto está dividido en módulos separados; aplicaciones que representan una única funcionalidad donde cada una tiene sus propios modelos, vistas, y templates. De esta forma, cada funcionalidad está aislada y se puede trabajar de forma independiente, favoreciendo la mantenibilidad y permitiendo que el sistema admita la adición de nuevas funcionalidades de forma sencilla, lo que permite abordar la última preocupación del _concern #1_. Esto no quita el hecho que todas las aplicaciones se despliegan en conjunto. 
+
+### Concern N°2
+
+En cuanto al _concern #2_ no se deberá cambiar el actual diseño del sistema, ya que este incluye mecanismos adecuados para abordarlo, así como son la implementación de un sistema de autenticación (**LogIn**) y la separación de funcionalidades según roles de usuario, lo  que permite controlar el acceso a las distintas partes del sistema. 
+
+### Concern N°3
+
+Finalmente, para el concern #3, se deberán integrar APIs de traducción automática, permitiendo así el soporte multilingüe, además de modificaciones en front-end para potenciar la usabilidad e intuitividad, pero que no afectan de alguna forma las decisiones de arquitecturas del proyecto.
 
 
 # Trade-offs y riesgos

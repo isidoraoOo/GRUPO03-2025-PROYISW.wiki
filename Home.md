@@ -27,6 +27,7 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 + **[Registro del trabajo realizado](Registro-del-trabajo-realizado)**
 
 ## Hito 4
++ **[Evaluación de arquitectura](Evaluación-de-Arquitectura)**
 
 ***
 

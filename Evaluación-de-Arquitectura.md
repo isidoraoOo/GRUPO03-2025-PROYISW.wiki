@@ -93,3 +93,14 @@ La implementación de una API de traducción automática favorece en la usabilid
   - _**Mitigación**_: Realizar una migración a una API de pago (financiada por la empresa FIA), que permita la traducción de diversos archivos .pdf y de la página en sí misma (aunque este último se puede mitigar mediante una extensión del navegador) a diversos idiomas, de tal manera que permita un mayor alcance a nivel internacional por parte del rubro agrícola.
 
 
+# Evaluación de las _Historias de Usuario_
+
+Durante el Hito 3, se realizaron pruebas funcionales sobre las historias de usuario desarrolladas, centradas principalmente en:
+
+- Traducción de texto y documentos PDF, mediante una API de traducción proporcionada por Azure, en su versión gratuita y limitada. Las pruebas permitieron verificar la funcionalidad básica de la traducción, pero revelaron debilidades en el manejo de errores, tiempos de respuesta y dependencias con el servicio externo.
+
+- Control de accesos mediante autenticación y asignación de roles, lo cual permitió validar que los usuarios podían ingresar al sistema según su tipo. Sin embargo, se identificó que usuarios no autorizados podrían ver o intentar ejecutar acciones que no les corresponden, lo que expuso un problema de autorización.
+
+
+# Modificaciones de artefactos y código
+

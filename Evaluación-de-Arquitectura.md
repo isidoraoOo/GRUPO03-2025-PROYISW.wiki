@@ -117,3 +117,44 @@ Durante el Hito 3, se realizaron pruebas funcionales sobre las historias de usua
  + **Modificación realizada**: Se incorporó la validación de permisos en el template y también para la [view.py](http://view.py/) en las aplicaciones de “enterSources” y “summaries”, mediante la instrucción ‘@permission_required’, evitando que los usuarios sin autorización puedan ejecutar funcionalidades como “Ingresar Fuentes” o “Realizar resúmenes”.
 
 + **Rationale**: Esta decisión surge como respuesta al concern de seguridad, identificado como crítico en la evaluación arquitectónica. Si bien la autenticación ya estaba implementada, la autorización por rol no estaba integrada de forma coherente en todas las capas del sistema. Al aplicar permisos a nivel de vistas y plantillas, se refuerza la protección contra accesos indebidos.
+
+
+# Registro de trabajo
+
+### **Identificación de 3 Concern**
+
++ _**tiempo:**_ 1h
+
++ _**Isidora**_
+
+### Consecuencias en los atributos de calidad y decisiones de arquitectura
+
++ _**tiempo:**_ 1h
+
++ _**María**_
+
+### Diseño y requisitos derivados de los concerns
+
++ _**tiempo**_: 3h
+
++ _**María, Isidora, Rodrigo, Alondra**_
+
+### Trade-offs y riesgos 
+
++ _**tiempo:**_ 1h
+
++ _**Rodrigo**_
+
+### Evaluación HUs
+
++ _**tiempo**_: 1:30h
+
++ _**Rodrigo, Isidora**_
+
+### Actualización de artefactos y código 
+
++ _**tiempo**_: 2:30h
+
++ **_Alondra_**
+
+## Tiempo total estimado: 10 horas. 

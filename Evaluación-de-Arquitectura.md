@@ -63,3 +63,26 @@ Finalmente, para el concern #3, se deberán integrar APIs de traducción automá
 
 # Trade-offs y riesgos
 
+## Escalabilidad v/s Disponibilidad
+Implementación de sharding permitiendo distribuir grandes volúmenes de datos en una arquitectura de microservicios, mejorando el rendimiento y escalabilidad horizontal, pero afectando la disponibilidad y consistencia de los datos.
+
+ - **Riesgo 1**: Si un shard falla, los datos de ese fragmento dejarán de estar disponibles temporalmente hasta solucionar dicha falla.
+   -  _**Mitigación**_: Implementar replicación entre shards para tener una mayor disponibilidad, por sí un shard falla.
+
+ - **Riesgo 2**: Mayor dificultad para mantener y monitorear múltiples shards.
+   - _**Mitigación**_: Uso de herramientas de gestión de clusters como MongoDB Atlas.
+
+
+## Seguridad v/s Mantenibilidad
+
+Minimizar los endpoints expuestos en el software o dividir funcionalidades entre servicios para mejorar la seguridad, pero llegando a dificultar la depuración y mantenimiento del sistema.
+
+- **Riesgo 1:** Exposición accidental o malintencionada de información sensible.
+  - _**Mitigación**_: Cifrado en tránsito y en reposo, control de acceso granular.
+
+- **Riesgo 2:** Un usuario puede acceder a funcionalidades que no le corresponden.
+  - _**Mitigación:**_ Revisión rigurosa de permisos y roles de los usuarios.
+
+
+## 
+

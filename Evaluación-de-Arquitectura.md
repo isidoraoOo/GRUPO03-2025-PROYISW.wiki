@@ -4,15 +4,14 @@
 El sistema debe ser capaz de trabajar con un volumen creciente de fuentes sin que la velocidad de respuesta del filtrado ni de la petición de fuentes se vea significativamente afectada. Por otra parte, eventualmente a los stakeholders les interesa que el sistema se amplíe en cuanto a funcionalidades, permitiendo la realización de boletines, integrando más herramientas de recopilación de datos, de procesamiento de información, entre otros.
 
 + **Atributos afectados:**
-  - Escalabilidad.
-  - Rendimiento.
-  - Mantenibilidad.
-  - Extensibilidad
-  - Disponibilidad
+  - Escalabilidad: Manejar un volumen creciente de fuentes requiere que el sistema pueda crecer sin degradarse.
+  - Rendimiento: La velocidad de respuesta debe mantenerse estable a medida que aumentan las fuentes.
+  - Extensibilidad: La necesidad de añadir funcionalidades futuras exige un diseño flexible. 
 
 + **Decisiones de arquitectura:** 
-  - Particionamiento horizontal de la base de datos.
-  - Implementación de arquitectura modular.
+  - Bases de datos distribuidas: El particionamiento en función de las temáticas permite escalar el almacenamiento de fuentes sin saturar una única BD.
+  - Servicios débilmente acoplados: Facilitan la integración de nuevas funcionalidades sin afectar las existentes.
+
 
 
 ## Concern N°2
@@ -20,13 +19,15 @@ El sistema debe ser capaz de trabajar con un volumen creciente de fuentes sin qu
 El sistema debe garantizar la integridad de las fuentes y datos que se utilizan para la generación de boletines, impidiendo la manipulación maliciosa tanto de su contenido, como de su almacenamiento dentro de la base de datos. Para ello, tiene que asegurar que solo las personas autorizadas por la institución puedan trabajar con ellas.
 
 + **Atributos afectados:**
-  - Seguridad.
-  - Privacidad.
-  - Mantenibilidad.
+  - Seguridad: Debe proteger los recursos del acceso de personajes externos a la organización.
+  - Privacidad: Solo personal autorizado debe acceder a datos sensibles.
+
 
 + **Decisiones de arquitectura:** 
-  - Implementar sistema de control de acceso.
-  - Separación de funcionalidades por roles y permisos.
+  - Implementar sistema de control de acceso: Define quién puede ingresar a la aplicación web.
+  - Separación de funcionalidades por roles y permisos: Limita acciones críticas a usuarios específicos.
+  - Registros de auditoría: Ayudan a rastrear cambios y mantener la integridad.
+
 
 
 ## Concern N°3
@@ -34,12 +35,13 @@ El sistema debe garantizar la integridad de las fuentes y datos que se utilizan 
 La interfaz de usuario del sistema debe ser clara y fácil de usar, de manera que le permita a las bibliotecarias hacer su trabajo de forma eficiente.
 
 + **Atributos afectados:**
-  - Usabilidad.
-  - Adaptabilidad.
+  - Usabilidad: La interfaz debe ser intuitiva para maximizar eficiencia en el trabajo diario.
+  - Adaptabilidad: Permite que el sistema atienda a diversidad de usuarios.
 
 + **Decisiones de arquitectura:** 
-  - Implementación de API de traducción.
-  - Diseño de interfaz intuitiva
+  - Implementación de API de traducción: Permite cambiar idiomas sin reescribir código.
+  - Diseño intuitivo: Reduce la curva de aprendizaje y errores en el uso.
+
 
 
 # Análisis de diseño

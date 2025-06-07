@@ -84,5 +84,12 @@ Minimizar los endpoints expuestos en el software o dividir funcionalidades entre
   - _**Mitigación:**_ Revisión rigurosa de permisos y roles de los usuarios.
 
 
-## 
+## Usabilidad v/s Rendimiento
+
+La implementación de una API de traducción automática favorece en la usabilidad de la aplicación; se vuelve más accesible para usuarios que no manejan el español. Sin embargo, el rendimiento de la aplicación dependerá del rendimiento de la API a implementar.  
+
+- **Riesgo**: El sistema podría demorar considerablemente en responder a las solicitudes del usuario.
+
+  - _**Mitigación**_: Realizar una migración a una API de pago (financiada por la empresa FIA), que permita la traducción de diversos archivos .pdf y de la página en sí misma (aunque este último se puede mitigar mediante una extensión del navegador) a diversos idiomas, de tal manera que permita un mayor alcance a nivel internacional por parte del rubro agrícola.
+
 

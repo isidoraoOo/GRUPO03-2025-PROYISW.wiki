@@ -100,11 +100,11 @@ _Isidora_
 + Ambito tarea: Diseño
 + Descripción del trabajo realizado: Diseño de plan de 3 pruebas de carga.
 
-**Explicación de resultado de pruebas de carga** <br>
+**Ejecución de pruebas de carga** <br>
 _Isidora_
-+ Horas Persona: 3 horas
-+ Ambito tarea: Análisis
-+ Descripción del trabajo realizado: Se explican los razonamientos de por qué se alcanza o no el resultado esperado.
++ Horas Persona: 5 horas
++ Ambito tarea: Pruebas
++ Descripción del trabajo realizado: Se ejecutan las pruebas en Jmeter y se registran sus resultados en gráficos.
 
 **Explicación de resultado de pruebas de carga** <br>
 _Isidora_

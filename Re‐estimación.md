@@ -33,3 +33,18 @@ La re-estimación también se puede encontrar en los [Issues](https://github.com
 | **HU09 - Historial de fuentes revisadas**       | 4                            | 8                             | Originalmente ubicada en un punto intermedio bajo, esta tarea moderada-alta se ajusta mejor al SP 8, pues implica manejo de queries, la lógica de por cuánto tiempo es necesario mantener los historiales, si los historiales son visibles para todos los usuarios, o si cada uno tendrá el suyo propio, entre otras consideraciones que se han de tener que incrementan la dificultad inicial. |
 | **HU10 - Clasificación de información**         | 5                            | 5                             | Esta HU ya se encontraba cerca de un punto de transición en la escala antigua. Se mantiene su nivel en SP 5, ya que representa una tarea de dificultad media. La revisión fue más de tipo representacional. |
 | **HU11 - Gestión de usuarios**                  | 6                            | 5                             | Aunque inicialmente marcada con SP 6, su esfuerzo real no llega a justificar un nivel alto. En la nueva escala, se asigna un SP 5, apropiado para tareas con lógica y estructura pero sin alta complejidad o integración crítica. |
+
+## Precisión de la escala original
+
+Durante la implementación posterior de las historias de usuario estimadas en el **Hito 2**, se identificaron desviaciones relevantes entre las estimaciones originales y el esfuerzo real requerido. **HU07** y **HU09** fueron claramente subestimadas, ya que no se contemplaron aspectos técnicos como integraciones complejas, transformaciones de datos o gestión avanzada de historiales. **HU08** presentó una estimación parcialmente precisa, pero fue afectada por dependencias externas no previstas (como APIs de pago), lo que sugiere una subestimación leve. En contraste, **HU10** y **HU11* fueron estimada con precisión, ya que su alcance y dificultad fueron bien comprendidos desde el inicio. Estos hallazgos refuerzan la necesidad del cambio a una escala de estimación más representativa y flexible, como la adoptada posteriormente (1-3-5-8-11). 
+
+| **Historia de Usuario** | **Estimación en Hito 2** | **Precisión Posterior** | **Observación** |
+|--------------------------|---------------------------|--------------------------|------------------|
+| **HU07**                 | Subestimada               | Baja precisión           | Ignoró complejidades de integración y archivos. |
+| **HU08**                 | Parcialmente precisa      | Margen de error leve     | No consideró limitaciones de APIs externas. |
+| **HU09**                 | Subestimada               | Baja precisión           | Subestimó lógica de visibilidad, retención y diseño. |
+| **HU10**                 | Acorde                    | Alta precisión           | Bien delimitada, sin desviaciones técnicas. |
+
+Finalmente, aunque en teoría la escala ofrecía mayor granularidad, esta fineza resultó contraproducente en la práctica: generaba ambigüedad, sobreanálisis y dificultades para alcanzar consensos en sesiones de planificación. Además, la tendencia a agrupar tareas en niveles superiores distorsionaba la escala y la volvía poco intuitiva. <br>
+
+La nueva escala, en cambio, facilitó las discusiones grupales, obligó a considerar con más seriedad los saltos de esfuerzo, y permitió que cada nivel representara mejor una categoría de complejidad y trabajo real. También hizo más natural incorporar factores que antes quedaban fuera de la estimación —como diseño, pruebas, o herramientas externas— y que ahora podían contemplarse al seleccionar un nivel más amplio y representativo.

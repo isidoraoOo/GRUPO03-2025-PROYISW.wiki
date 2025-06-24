@@ -31,6 +31,7 @@ Actualmente la empresa FIA realiza esta labor generando los boletines de vigilan
 + **[Registro del trabajo realizado](Registro-del-trabajo-realizado)**
 
 ## Hito 5
++ **[Inspecciones con Sonarqube](Inspecciones)**
 + **[Pruebas de carga](Pruebas-de-carga)**
 + **[Re-estimación de Historias de Usuario](Re‐estimación)**
 + **[Registro del trabajo realizado](Registro-del-trabajo-realizado)**

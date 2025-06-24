@@ -1,18 +1,14 @@
-## Link al Registro
+#  Registro a 20 de mayo de 2025
+![](https://i.postimg.cc/8zL5j2b2/Screenshot-from-2025-05-20-22-17-25.png)
+
+### Link al Registro
 Visitar la organización del trabajo realizado en el siguiente enlace:
 
 > https://docs.google.com/spreadsheets/d/1dCmw0rNpQvKkegqPlSy-rkB3_-dOrYcffvaeGsW9e5s/edit?gid=1914136953#gid=1914136953
 
-<br>
-
-###  Registro a 20 de mayo de 2025
-![](https://i.postimg.cc/8zL5j2b2/Screenshot-from-2025-05-20-22-17-25.png)
-
-
 ***
 
-
-###  Registro a 06 de junio de 2025
+#  Registro a 06 de junio de 2025
 
 **Identificación de concerns** <br>
 _Isidora_
@@ -69,3 +65,55 @@ Se realizaron ajustes en los templates y vistas para restringir el acceso según
 ### Protección en vista con decorador `@permission_required`
 
 <img src="https://github.com/user-attachments/assets/df7aa6c4-b8d9-4a49-86e4-58c550fe62d8" width="600"/>
+
+***
+
+#  Registro a 24 de junio de 2025
+
+**Ejecución e inspección de Sonarqube** <br>
+_Rodrigo_
++ Horas Persona: 1 hora
++ Ambito tarea: Pruebas
++ Descripción del trabajo realizado: Se realiza la inspección de la sección "summaries" y se registran los resultados obtenidos.
+
+**Recomendaciones para la mejora de código** <br>
+_Rodrigo_
++ Horas Persona: 1 hora
++ Ambito tarea: Diseño
++ Descripción del trabajo realizado: Se decide y describe cómo serán abordadas las recomendaciones hechas por el software.
+
+**Corrección de código** <br>
+_Alondra_
++ Horas Persona: 1 hora
++ Ambito tarea: Desarrollo
++ Descripción del trabajo realizado: Se corrigen los quality issues del código seleccionado e identificados, y se incorporan a la plataforma.
+
+**Re-inspección** <br>
+_Alondra_
++ Horas Persona: 2 horas
++ Ambito tarea: Pruebas
++ Descripción del trabajo realizado: Se documentan y versionan los resultados de la re-inspección del código corregido.
+
+**Plan de pruebas de carga** <br>
+_Isidora_
++ Horas Persona: 3 horas
++ Ambito tarea: Diseño
++ Descripción del trabajo realizado: Diseño de plan de 3 pruebas de carga.
+
+**Explicación de resultado de pruebas de carga** <br>
+_Isidora_
++ Horas Persona: 3 horas
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se explican los razonamientos de por qué se alcanza o no el resultado esperado.
+
+**Explicación de resultado de pruebas de carga** <br>
+_Isidora_
++ Horas Persona: 3 horas
++ Ambito tarea: Análisis
++ Descripción del trabajo realizado: Se explican los razonamientos de por qué se alcanza o no el resultado esperado.
+
+**Re-estimación** <br>
+_María_
++ Horas Persona: 1 hora
++ Ambito tarea: Diseño
++ Descripción del trabajo realizado: Se re-define escala de story point y se usa para re-establecer estimación. Se justifican y explican los cambios realizados.

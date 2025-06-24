@@ -42,7 +42,7 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
   <br>
 
 **2. Crear y activar el entorno virtual de python   <br>**
-   El siguiente paso es opcional. Este nos permite trabajar dentro de un entorno virtual en lugar del entorno global, así aislamos las dependencias para evitar conflictos entre proyectos y proteger el sistema operativo. Teniendo ello en cuenta, recomendamos llevarlo a cabo, sin embargo, ha sido probado en entorno global tanto como en virtual por miembros del equipo.   <br>
+   El siguiente paso es opcional pero ampliamente recomendado. Este nos permite trabajar dentro de un entorno virtual en lugar del entorno global, así aislamos las dependencias para evitar conflictos entre proyectos y proteger el sistema operativo. Teniendo ello en cuenta, recomendamos llevarlo a cabo, sin embargo, ha sido probado en entorno global tanto como en virtual por miembros del equipo.   <br>
 
    En el repositorio se incluye un entorno virtual creado con venv. Lo activamos con la siguiente línea, dependiendo si nos encontramos en Linux o Windows, respectivamente: <br>
    `$ source venv/bin/activate` <br>
@@ -53,61 +53,17 @@ Adicionalmente, es necesario contar con permisos de superusuario o administrador
   <br>
 
 **3. Instalación de Dependencias**
-A continuación se presentan dos opciones, descargar los últimos programas necesarios manualmente, o hacerlo a partir del archivo _requirements.txt_, disponible en el repositorio. <br>
-
-<br>
-
-_**Instalación Manual**_ <br>
-
-* Instalación de Django   <br>
-   Descargamos el framework con el gestor de paquetes pip:   <br>
-   `$ pip install django==<version>`   <br>
-   En _version_ se debe reemplazar la versión que se desea instalar; igualmente, es posible omitir desde los signos de igualdad en adelante si no desea especificarla. Por nuestra parte, utilizamos la versión 5.1.2.
-	
-   Verificamos la correcta instalación mediante el comando:   <br>
-   `$ django-admin --version`
-
-  <br>
-
-* Instalación de Psycopg   <br>
-   En caso de estar trabajando en un entorno virtual, descargamos psycopg para el proyecto. Este corresponde al adaptador de PostgreSQL que utilizaremos para manipular la base de datos:  <br>
-   `$ pip install psycopg` <br>
-
-  <br>
-
-* Instalación de Django REST Framework <br>
-   Para el uso de servicios en el proyecto, descargamos el framework que nos permitirá construir proyectos software bajo la arquitectura REST, además de realizar pruebas sobre las operaciones HTTP mediante una interfaz administrativa:  <br>
-   `$  pip install djangorestframework` <br>
-
-  <br>
- 
-* Instalación de Request <br>
-  Corresponde a una biblioteca de Python que facilita realizar solicitudes HTTP de manera sencilla y amigable, la cual usamos para interactuar con APIs, descargar contenido web, o enviar datos.<br>
-   `pip install requests` <br>
-
-<br>
-
-* Instalación de Pillow <br>
-  Para la implementación del blog, necesitamos descargar la herramienta Pillow con el comando: <br>
-  `python -m pip install Pillow (para blog)` <br>
+A continuación se presentan dos opciones, descargar los programas necesarios manualmente, o hacerlo a partir del archivo _requirements.txt_, disponible en el repositorio. Se explicara esta última opción en cuanto actualmente las dependencias necesarias son demasiadas para ir por cada una de ellas individualmente. <br>
 
 <br>
 
  * Instalación de Rust <br>
-   En la [Página Web de Rustup](https://rustup.rs/), seguir las instrucciones correspondientes para obtener el instalador en la máquina anfitriona; este nos permitirá instalar el lenguaje de instalación Rust. <br>
-
-<br>
-
- * Instalación de dependencias relacionadas a la sección de noticias <br>
- `pip install beautifulsoup4 newspaper3k transformers` <br>
- `pip install --upgrade newspaper3k` <br>
- `pip install lxml_html_clean` <br>
- `pip install tensorflow` <br>
+   En primer lugar, acceder a la [Página Web de Rustup](https://rustup.rs/), seguir las instrucciones correspondientes para obtener el instalador en la máquina anfitriona; este nos permitirá instalar el lenguaje de instalación Rust. <br>
 
 <br>
 
 _**Requirements.txt**_ <br>
-   Ejecutamos, preferentemente dentro de un entorno virtual, el siguiente comando: <br>
+   Ejecutamos dentro del entorno virtual, el siguiente comando: <br>
    `$ pip install -r requirements.txt` <br>
    Esto instalará todos los programas necesarios para el funcionamiento del proyecto base. Como se mencionó previamente, se recomienda ejecutarlo de manera aislada en cuanto evitamos conflictos entre proyectos,
 

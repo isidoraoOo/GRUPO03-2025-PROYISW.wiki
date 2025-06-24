@@ -12,9 +12,9 @@ Esta escala se creó en el Hito 2 en base a especulaciones respecto al trabajo q
 |-------------|--------------|--------------------------------------------------------|
 | 1           | 0-2 HH       | Tarea trivial o muy fácil, sin esfuerzo significativo. |
 | 3           | 2-6 HH       | Moderada, con poco riesgo o dependencias pero que requiere esfuerzo.              |
-| 5           | 6-10 HH      | Moderada-Alta, puede incluir necesidad de lógica, validaciones, incertidumbre y exigir tiempo.           |
-| 8           | 10-16 HH     | Compleja, con integración o pruebas requeridas y la implicación de varios criterios.        |
-| 11          | 16-24 HH     | Muy compleja, lógica avanzada o colaboración necesaria.|
+| 5           | 6-12 HH      | Moderada-Alta, puede incluir necesidad de lógica, validaciones, incertidumbre y exigir tiempo.           |
+| 8           | 12-20 HH     | Compleja, con integración o pruebas requeridas y la implicación de varios criterios.        |
+| 11          | +20 HH     | Muy compleja, lógica avanzada o colaboración necesaria.|
 
 
 ## Justificación
@@ -24,4 +24,12 @@ Por ello decidimos cambiarnos a una escala de tipo **1 - 3 - 5 - 8 - 11**. Esta 
 
 ## Reestimación de las HU
 Se ajustaron los Story Points asignados a cada HU en función a las modificaciones realizadas a la escala. Estas valoraciones fueron realizadas en el equipo mediante el sistema de Planning Poker, hasta que conjuntamente se consideraron las más apropiadas. <br>
-La re-estimación se puede encontrar en los [Issues](https://github.com/isidoraoOo/GRUPO03-2025-PROYISW/issues) del proyecto como comentario de cada una de las historias de usuario, para una comparativa visual más cómoda.
+La re-estimación también se puede encontrar en los [Issues](https://github.com/isidoraoOo/GRUPO03-2025-PROYISW/issues) del proyecto como comentario de cada una de las historias de usuario.
+
+| **Historia de Usuario**                         | **Estimación Original (SP)** | **Estimación Revisada (SP)** | **Justificación** |
+|-------------------------------------------------|------------------------------|-------------------------------|--------------------|
+| **HU07 - Importación de datos externos**        | 6                            | 5                             | En la escala anterior, se asignó un SP 6, pero este nivel medio-bajo no reflejaba adecuadamente el esfuerzo real involucrado. En la nueva escala, 5 abarca mejor tareas de esfuerzo moderado, como la integración de datos externos. Se mantuvo la carga estimada, solo se ajustó el nivel representativo. |
+| **HU08 - Traducción Automática**                | 7                            | 11                             | La estimación original ubicaba esta historia en un nivel de complejidad media-alta. En la nueva escala, un SP de 8 refleja con mayor precisión el trabajo técnico requerido para la integración de sistemas de traducción, validación y pruebas, sin sobredimensionar el esfuerzo. En cuanto a esfuerzo, correspondería a un nivel 8, sin embargo, en sus iteraciones nos dimos cuenta que para una correcta implementación harían falta herramientas y APIs de paga, lo que añade una carga significativa. |
+| **HU09 - Historial de fuentes revisadas**       | 4                            | 3                             | Originalmente ubicada en un punto intermedio bajo, esta tarea sencilla con poca lógica compleja se adapta mejor al SP 3. |
+| **HU10 - Clasificación de información**         | 5                            | 5                             | Esta HU ya se encontraba cerca de un punto de transición en la escala antigua. Se mantiene su nivel en SP 5, ya que representa una tarea de dificultad media. La revisión fue más de tipo representacional. |
+| **HU11 - Gestión de usuarios**                  | 6                            | 5                             | Aunque inicialmente marcada con SP 6, su esfuerzo real no llega a justificar un nivel alto. En la nueva escala, se asigna un SP 5, apropiado para tareas con lógica y estructura pero sin alta complejidad o integración crítica. |
